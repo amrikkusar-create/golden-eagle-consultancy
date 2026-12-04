@@ -2423,3 +2423,57 @@ button:focus-visible, a:focus-visible, [role="button"]:focus-visible {
         border-radius: 14px;
     }
 }
+
+/* Restore the earlier full-width header appearance while keeping it sticky */
+header {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 40px;
+    background: rgba(255,255,255,.98);
+    border-bottom: 1px solid rgba(16,42,67,.08);
+    box-shadow: 0 2px 8px rgba(0,0,0,.08);
+    backdrop-filter: blur(10px);
+}
+
+/* Keep background photography visible beneath readable overlays */
+.hero {
+    background-image:
+      linear-gradient(rgba(7,27,46,.28), rgba(7,27,46,.28)),
+      url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=2070&auto=format&fit=crop');
+    background-size: cover;
+    background-position: center 42%;
+}
+.hero::before {
+    background:
+      radial-gradient(ellipse at 50% 42%, rgba(16,42,67,.04), rgba(7,27,46,.22) 75%),
+      linear-gradient(115deg, rgba(7,27,46,.30), rgba(16,42,67,.12) 55%, rgba(7,27,46,.30));
+}
+.country-card::before {
+    background: linear-gradient(180deg, rgba(7,27,46,.02) 10%, rgba(7,27,46,.55) 100%);
+    opacity: .78;
+}
+.insights-hero-banner {
+    background-size: cover !important;
+    background-position: center !important;
+}
+.enquiry-section {
+    background:
+      linear-gradient(125deg, rgba(7,27,46,.58), rgba(23,62,91,.48)),
+      url('https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?q=80&w=2000&auto=format&fit=crop') center/cover no-repeat !important;
+}
+
+/* Keep the sticky header usable on narrow screens */
+@media (max-width: 767px) {
+    header {
+        width: 100%;
+        padding: 10px 15px;
+        background: rgba(255,255,255,.98);
+    }
+}
