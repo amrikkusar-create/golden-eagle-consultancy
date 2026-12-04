@@ -2808,3 +2808,32 @@ nav a:hover::after {
         flex-basis: 86vw;
     }
 }
+
+
+/* Reviews: 3 cards per page on desktop; 1 card per page on small screens */
+.reviews-section .reviews-container {
+    width: 100%;
+    max-width: 100%;
+    justify-content: flex-start;
+    gap: 20px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-padding: 0;
+}
+.reviews-section .review-card {
+    box-sizing: border-box;
+    flex: 0 0 calc((100% - 40px) / 3);
+    min-width: 0;
+    scroll-snap-align: start;
+}
+.reviews-carousel-controls .pagination-dots {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 0;
+}
+@media (max-width: 767px) {
+    .reviews-section .review-card {
+        flex-basis: 86vw;
+    }
+}
