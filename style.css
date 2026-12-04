@@ -2747,3 +2747,11 @@ nav a:hover::after {
         padding: 0;
     }
 }
+
+
+/* Reduce the clients-and-trust heading on desktop only; preserve mobile layout */
+@media (min-width: 768px) {
+    .stats-section .story-footer-heading {
+        font-size: clamp(20px, 2.1vw, 26px);
+    }
+}
