@@ -1683,3 +1683,47 @@ h2 {
 h3 {
     font-weight: 600;
 }
+
+
+/* Continuous, seamless logo marquee for the Featured In section */
+.media-banner {
+    display: block;
+    overflow: hidden;
+    width: 100%;
+    padding: 25px 0;
+}
+
+.media-banner-track {
+    display: flex;
+    width: max-content;
+    animation: featured-logos-loop 28s linear infinite;
+    will-change: transform;
+}
+
+.media-logo-group {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex: 0 0 auto;
+    gap: 56px;
+    padding: 0 28px;
+}
+
+.media-logo {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 auto;
+    white-space: nowrap;
+}
+
+@keyframes featured-logos-loop {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+}
+
+@media (max-width: 767px) {
+    .media-banner { padding: 20px 0; }
+    .media-logo-group { gap: 36px; padding: 0 18px; }
+    .media-banner-track { animation-duration: 22s; }
+}
