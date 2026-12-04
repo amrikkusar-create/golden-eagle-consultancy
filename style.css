@@ -2423,3 +2423,16 @@ button:focus-visible, a:focus-visible, [role="button"]:focus-visible {
         border-radius: 14px;
     }
 }
+
+/* Consistent heading system: all headings use regular-weight H2 styling */
+h2 {
+    font-weight: 400 !important;
+    text-decoration: none !important;
+    text-decoration-color: transparent !important;
+}
+
+/* Remove the orange accent bar from the testimonial heading */
+.testimonial-title {
+    border-left: 0 !important;
+    padding-left: 0;
+}
