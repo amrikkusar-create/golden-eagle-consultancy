@@ -25,6 +25,13 @@ const videoData = [
         desc1: "Watch a client testimonial about their experience with Golden Eagle Consultancy.",
         desc2: "Select the video to watch the full testimonial.",
         embedUrl: "https://www.youtube.com/embed/QCLgsp6zcmo?autoplay=1"
+    },
+    {
+        bg: "https://img.youtube.com/vi/_fQEu-FY_DE/hqdefault.jpg",
+        caption: "Golden Eagle Consultancy — Client Testimonial",
+        desc1: "Watch a client testimonial about their experience with Golden Eagle Consultancy.",
+        desc2: "Select the video to watch the full testimonial.",
+        embedUrl: "https://www.youtube.com/embed/_fQEu-FY_DE?autoplay=1"
     }
 ];
 
