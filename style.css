@@ -1640,7 +1640,7 @@ footer.site-footer {
 
 /* Keep the testimonial video fixed while the thumbnail strip slides */
 .thumbnails-row {
-    width: min(900px, calc(100% - 40px));
+    width: min(760px, calc(100% - 40px));
     margin-left: auto;
     margin-right: auto;
     justify-content: flex-start;
