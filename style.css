@@ -1858,3 +1858,9 @@ h3 {
         font-size: 14.5px;
     }
 }
+
+
+/* Warm cream background for the complete footer section */
+footer.site-footer {
+    background-color: #fff4e3;
+}
