@@ -2704,3 +2704,46 @@ nav a:hover::after {
     display: none !important;
     content: none !important;
 }
+
+
+/* Customer's Speak: standard-size video with plain side text */
+@media (min-width: 768px) {
+    .testimonials-section .main-testimonial {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 36px;
+        text-align: left;
+    }
+
+    .testimonials-section .video-card-large {
+        width: 480px;
+        height: 270px;
+        max-width: 48%;
+        flex: 0 1 480px;
+        aspect-ratio: 16 / 9;
+    }
+
+    .testimonials-section .testimonial-text-content {
+        flex: 1 1 0;
+        max-width: none;
+        width: auto;
+        padding: 0;
+        margin: 0;
+        background: transparent;
+        border: 0;
+        border-radius: 0;
+        box-shadow: none;
+        text-align: left;
+    }
+}
+
+@media (max-width: 767px) {
+    .testimonials-section .testimonial-text-content {
+        background: transparent;
+        border: 0;
+        border-radius: 0;
+        box-shadow: none;
+        padding: 0;
+    }
+}
