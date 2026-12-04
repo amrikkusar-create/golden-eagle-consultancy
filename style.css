@@ -2910,3 +2910,23 @@ nav a:hover::after {
         padding: 22px 20px;
     }
 }
+
+
+/* Header action buttons: light orange accent for key actions */
+header .header-actions .btn-outline,
+header .header-actions .btn-pay,
+header .header-actions .phone-circle {
+    background: #fce2bd !important;
+    border: 1px solid #f4c98f !important;
+    color: #5b3510 !important;
+    box-shadow: none;
+    transition: background-color .2s ease, border-color .2s ease, transform .2s ease;
+}
+
+header .header-actions .btn-outline:hover,
+header .header-actions .btn-pay:hover,
+header .header-actions .phone-circle:hover {
+    background: #f8d3a0 !important;
+    border-color: #edb96f !important;
+    color: #4a2a0b !important;
+}
