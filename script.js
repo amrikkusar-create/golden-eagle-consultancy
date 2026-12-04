@@ -60,7 +60,16 @@ function initVideoSlideshow() {
         const thumb = document.createElement('div');
         thumb.className = `thumb-card ${idx === currentVideoIndex ? 'active-thumb' : ''}`;
         thumb.style.backgroundImage = `url('${item.bg}')`;
+        thumb.setAttribute('role', 'button');
+        thumb.setAttribute('tabindex', '0');
+        thumb.setAttribute('aria-label', `Select testimonial ${idx + 1}: ${item.caption}`);
         thumb.onclick = () => selectVideoSlide(idx);
+        thumb.onkeydown = (event) => {
+            if (event.key === 'Enter' || event.key === ' ') {
+                event.preventDefault();
+                selectVideoSlide(idx);
+            }
+        };
         thumb.innerHTML = `<div class="play-btn-sm"><i class="fa-solid fa-play"></i></div>`;
         thumbContainer.appendChild(thumb);
     });
@@ -70,6 +79,11 @@ function initVideoSlideshow() {
 
 function selectVideoSlide(idx) {
     currentVideoIndex = idx;
+    updateVideoMainCard();
+}
+
+function changeVideoSlide(direction) {
+    currentVideoIndex = (currentVideoIndex + direction + videoData.length) % videoData.length;
     updateVideoMainCard();
 }
 
