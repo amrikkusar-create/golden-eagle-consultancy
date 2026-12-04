@@ -1636,3 +1636,50 @@ footer.site-footer {
     .testimonial-slide-prev { left: 9px; }
     .testimonial-slide-next { right: 9px; }
 }
+
+
+/* =========================================
+   Clean typography and highlighted H2 headings
+   ========================================= */
+
+/* Keep regular website copy readable instead of making every line bold. */
+body {
+    font-weight: 400;
+}
+
+p,
+li,
+label,
+small,
+.footer-links-list a,
+.testimonial-desc,
+.services-subtext,
+.review-text,
+.enquiry-subtext,
+.office-address,
+.contact-info-item,
+.blog-date {
+    font-weight: 400 !important;
+}
+
+/* Use medium emphasis only for short inline highlights. */
+strong,
+b {
+    font-weight: 600;
+}
+
+/* Give section headings a clear, consistent highlight. */
+h2 {
+    color: #1a365d;
+    font-weight: 700 !important;
+    text-decoration: underline;
+    text-decoration-color: #f39c12;
+    text-decoration-thickness: 3px;
+    text-underline-offset: 8px;
+    text-decoration-skip-ink: auto;
+}
+
+/* Keep smaller heading levels distinct without making body copy heavy. */
+h3 {
+    font-weight: 600;
+}
