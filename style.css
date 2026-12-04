@@ -2532,3 +2532,118 @@ header {
         flex-basis: 210px;
     }
 }
+
+
+/* Compact, refined desktop navigation */
+@media (min-width: 1100px) {
+    header {
+        min-height: 68px;
+        padding: 7px clamp(18px, 2.2vw, 34px);
+        gap: clamp(10px, 1.2vw, 18px);
+    }
+
+    .logo-container {
+        flex: 0 0 auto;
+    }
+
+    .logo-est {
+        font-size: 8px;
+        margin-bottom: -3px;
+        letter-spacing: .8px;
+    }
+
+    .logo-text {
+        font-size: clamp(25px, 2vw, 30px);
+        line-height: 1;
+        letter-spacing: -1px;
+    }
+
+    .logo-tagline {
+        font-size: 8px;
+        margin-top: 0;
+        letter-spacing: .35px;
+    }
+
+    header nav {
+        flex: 1 1 auto;
+        justify-content: center;
+        gap: clamp(8px, .9vw, 14px);
+        min-width: 0;
+    }
+
+    header nav a {
+        padding: 8px 0;
+        font-size: 11.5px;
+        font-weight: 600;
+        white-space: nowrap;
+        gap: 3px;
+    }
+
+    header nav a i {
+        font-size: 8px !important;
+    }
+
+    .header-actions {
+        flex: 0 0 auto;
+        gap: 7px;
+    }
+
+    .header-actions .btn-outline {
+        padding: 7px 9px;
+        font-size: 10px;
+        font-weight: 650;
+        white-space: nowrap;
+    }
+
+    .header-actions .phone-circle {
+        width: 30px;
+        height: 30px;
+        font-size: 12px;
+        flex: 0 0 30px;
+    }
+
+    .header-actions .btn-pay {
+        padding: 7px 12px;
+        font-size: 11px;
+        white-space: nowrap;
+    }
+
+    .header-actions .country-select {
+        padding: 4px 7px;
+        gap: 4px;
+        font-size: 10px;
+        flex: 0 0 auto;
+    }
+
+    .header-actions .country-select img {
+        width: 16px;
+        height: 16px;
+    }
+}
+
+/* Slightly roomier desktop header on medium-width laptops */
+@media (min-width: 1100px) and (max-width: 1250px) {
+    header {
+        padding-left: 14px;
+        padding-right: 14px;
+        gap: 8px;
+    }
+
+    header nav {
+        gap: 7px;
+    }
+
+    header nav a {
+        font-size: 10.5px;
+    }
+
+    .header-actions {
+        gap: 5px;
+    }
+
+    .header-actions .btn-outline {
+        padding-left: 7px;
+        padding-right: 7px;
+        font-size: 9px;
+    }
+}
