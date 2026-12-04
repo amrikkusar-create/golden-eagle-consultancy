@@ -2385,40 +2385,41 @@ button:focus-visible, a:focus-visible, [role="button"]:focus-visible {
 }
 
 
-/* Watch Our Story: prominent H1 and edge-to-edge video */
+/* Watch Our Story: H2 heading and video inset from the section edges */
 .story-section {
     width: 100%;
     max-width: none;
-    padding: 64px 0 48px;
+    padding: 64px clamp(20px, 4vw, 64px) 48px;
     overflow: hidden;
 }
 .story-section .story-title {
-    width: min(1200px, calc(100% - 40px));
+    width: 100%;
+    max-width: 1200px;
     margin: 0 auto 30px;
-    font-size: clamp(32px, 4vw, 48px);
-    line-height: 1.15;
+    font-size: clamp(28px, 3vw, 40px);
+    line-height: 1.2;
     font-weight: 500;
     color: #102a43;
 }
 .story-section .story-video-card {
     width: 100%;
-    max-width: none;
-    height: clamp(280px, 56.25vw, 780px);
+    max-width: 1440px;
+    height: clamp(280px, 50vw, 720px);
     margin: 0 auto;
-    border-radius: 0;
+    border-radius: 20px;
 }
 
-/* Keep the full-width video proportionate on phones */
+/* Maintain visible side spacing on smaller screens */
 @media (max-width: 767px) {
     .story-section {
-        padding: 46px 0 34px;
+        padding: 46px 16px 34px;
     }
     .story-section .story-title {
-        width: calc(100% - 32px);
         margin-bottom: 22px;
-        font-size: clamp(28px, 7vw, 36px);
+        font-size: clamp(26px, 6vw, 34px);
     }
     .story-section .story-video-card {
-        height: clamp(240px, 62vw, 430px);
+        height: clamp(220px, 58vw, 400px);
+        border-radius: 14px;
     }
 }
