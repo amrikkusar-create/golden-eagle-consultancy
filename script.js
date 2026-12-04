@@ -165,7 +165,7 @@ const heroSlides = [
     {
         title: "EXPERTLY NAVIGATED<br>SEAMLESSLY DELIVERED",
         subtitle: "YOUR IMMIGRATION PARTNER SINCE 1994",
-        bg: "linear-gradient(rgba(15, 23, 42, 0.75), rgba(15, 23, 42, 0.75)), url('https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?q=80&w=2000&auto=format&fit=crop')"
+        bg: "linear-gradient(rgba(15, 23, 42, 0.58), rgba(15, 23, 42, 0.58)), url('https://www.shutterstock.com/image-photo/usa-visa-green-card-us-260nw-2456675655.jpg')"
     }
 ];
 
