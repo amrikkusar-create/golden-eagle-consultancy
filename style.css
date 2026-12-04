@@ -1696,7 +1696,7 @@ h3 {
 .media-banner-track {
     display: flex;
     width: max-content;
-    animation: featured-logos-loop 28s linear infinite;
+    animation: featured-logos-loop 16s linear infinite;
     will-change: transform;
 }
 
@@ -1705,8 +1705,8 @@ h3 {
     align-items: center;
     justify-content: space-around;
     flex: 0 0 auto;
-    gap: 56px;
-    padding: 0 28px;
+    gap: 72px;
+    padding: 0 36px;
 }
 
 .media-logo {
@@ -1715,6 +1715,11 @@ h3 {
     justify-content: center;
     flex: 0 0 auto;
     white-space: nowrap;
+    font-size: 25px !important;
+}
+
+.media-logo small {
+    font-size: 11px !important;
 }
 
 @keyframes featured-logos-loop {
@@ -1723,7 +1728,9 @@ h3 {
 }
 
 @media (max-width: 767px) {
-    .media-banner { padding: 20px 0; }
-    .media-logo-group { gap: 36px; padding: 0 18px; }
-    .media-banner-track { animation-duration: 22s; }
+    .media-banner { padding: 22px 0; }
+    .media-logo-group { gap: 48px; padding: 0 24px; }
+    .media-logo { font-size: 21px !important; }
+    .media-logo small { font-size: 10px !important; }
+    .media-banner-track { animation-duration: 13s; }
 }
