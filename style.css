@@ -2647,3 +2647,48 @@ header {
         font-size: 9px;
     }
 }
+
+
+/* Minimal header palette: white background, black navigation, gold-and-black logo */
+header {
+    background: #ffffff !important;
+    color: #111111;
+    border-bottom: 1px solid #eeeeee;
+    box-shadow: 0 2px 8px rgba(0,0,0,.04);
+}
+
+header nav a,
+header .logo-est,
+header .logo-tagline,
+header .header-actions .btn-outline,
+header .header-actions .btn-pay,
+header .header-actions .country-select {
+    color: #111111 !important;
+}
+
+header .logo-text {
+    color: #c49a3a !important;
+}
+
+header .logo-tagline {
+    font-weight: 600;
+}
+
+header nav a:hover {
+    color: #c49a3a !important;
+}
+
+header .header-actions .btn-outline,
+header .header-actions .btn-pay,
+header .header-actions .country-select {
+    background: #ffffff !important;
+    border: 1px solid #dddddd;
+    box-shadow: none;
+}
+
+header .header-actions .phone-circle {
+    background: #ffffff !important;
+    color: #111111 !important;
+    border: 1px solid #dddddd;
+    box-shadow: none;
+}
