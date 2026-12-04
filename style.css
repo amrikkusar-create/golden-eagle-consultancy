@@ -2747,3 +2747,27 @@ nav a:hover::after {
         padding: 0;
     }
 }
+
+
+/* Customer's Speak: requested thumbnail size and positioning */
+.testimonials-section .thumb-card {
+    width: 220px;
+    height: 123px;
+    flex: 0 0 220px;
+    border-radius: 14px;
+}
+
+.testimonials-section .thumbnails-row {
+    display: flex;
+    gap: 20px;
+    margin-top: 430px;
+    margin-left: 150px;
+}
+
+@media (max-width: 767px) {
+    .testimonials-section .thumbnails-row {
+        margin-top: 24px;
+        margin-left: 0;
+        gap: 14px;
+    }
+}
