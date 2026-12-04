@@ -1732,7 +1732,7 @@ h3 {
     .media-logo-group { gap: 48px; padding: 0 24px; }
     .media-logo { font-size: 21px !important; }
     .media-logo small { font-size: 10px !important; }
-    .media-banner-track { animation-duration: 13s; }
+    .media-banner-track { animation-duration: 7s; }
 }
 
 
