@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Golden Eagle Consultany</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Side Sticky Enquiry Tab -->
+    <div class="enquire-badge" onclick="scrollToEnquiry()">Enquire Now</div>
+
+    <!-- Scroll Top Indicator -->
+    <div class="scroll-top-btn" onclick="scrollToTop()"><i class="fa-solid fa-arrow-up"></i></div>
+
+    <!-- Header Navigation Bar -->
+    <header>
+        <div class="logo-container" onclick="scrollToTop()">
+            <div>
+                <span class="logo-est">Estd. 2023</span>
+                <span class="logo-text">IMMIGRATION</span>
+                <span class="logo-tagline">Golden Eagle Consultany</span>
+            </div>
+        </div>
+
+        <nav>
+            <a href="#">Home</a>
+            <a href="#services">About Us <i class="fa-solid fa-chevron-down" style="font-size: 10px;"></i></a>
+            <a href="#services">Skilled <i class="fa-solid fa-chevron-down" style="font-size: 10px;"></i></a>
+            <a href="#services">Business <i class="fa-solid fa-chevron-down" style="font-size: 10px;"></i></a>
+            <a href="#services">Work <i class="fa-solid fa-chevron-down" style="font-size: 10px;"></i></a>
+            <a href="#services">Visit <i class="fa-solid fa-chevron-down" style="font-size: 10px;"></i></a>
+            <a href="#enquiry">Offices <i class="fa-solid fa-chevron-down" style="font-size: 10px;"></i></a>
+            <a href="#insights">Resources <i class="fa-solid fa-chevron-down" style="font-size: 10px;"></i></a>
+        </nav>
+
+        <div class="header-actions">
+            <a href="#enquiry" class="btn-outline">Track Application</a>
+            <a href="#enquiry" class="btn-outline">Immigration Checker</a>
+            <a href="tel:+918595338595" class="phone-circle">
+                <i class="fa-solid fa-phone"></i>
+            </a>
+            <a href="#enquiry" class="btn-pay">Pay Now</a>
+            <div class="country-select">
+                <img src="https://flagcdn.com/w40/us.png" alt="US Flag">
+                <i class="fa-solid fa-chevron-down" style="font-size: 10px; color: #666;"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Section 1: Hero Banner -->
+    <section class="hero" id="hero-bg">
+        <div class="side-bar"></div>
+
+        <h1 id="hero-title">Crafting Immigration<br>Journeys Since 2023</h1>
+        
+        <div class="hero-badge" id="hero-subtitle">Powered By Experience</div>
+        
+        <button class="btn-consultation" onclick="scrollToEnquiry()">Free Consultation</button>
+
+        <div class="carousel-btn prev" onclick="changeHeroSlide(-1)">
+            <i class="fa-solid fa-chevron-left"></i>
+        </div>
+        <div class="carousel-btn next" onclick="changeHeroSlide(1)">
+            <i class="fa-solid fa-chevron-right"></i>
+        </div>
+    </section>
+
+    <!-- Section 2: Customer's Speak -->
+    <section class="testimonials-section">
+        <div class="side-bar"></div>
+
+        <div class="badge-pill">Customer's Speak</div>
+
+        <div class="main-testimonial">
+            <div class="video-card-large" onclick="openVideo('https://www.youtube.com/watch?v=1t4Od36pQa8')">
+                <div class="video-overlay"></div>
+                <div class="play-btn">
+                    <i class="fa-solid fa-play"></i>
+                </div>
+                <div class="video-caption">And I would sincerely want</div>
+            </div>
+
+            <div class="testimonial-text-content">
+                <h2 class="testimonial-title">
+                    Trusted by families for over <span>5+ years</span>
+                </h2>
+                <p class="testimonial-desc">
+                    At Golden Eagle Consultany, success isn't measured by numbers alone — it's reflected in the confidence, relief, and happiness of our clients.
+                </p>
+                <p class="testimonial-desc">
+                    Their journeys speak of our <strong>integrity</strong>, <strong>credibility</strong>, and <strong>commitment</strong>.
+                </p>
+            </div>
+        </div>
+
+        <div class="thumbnails-row">
+            <div class="thumb-card" onclick="openVideo('https://www.youtube.com/watch?v=aq-BPG0M4Mg&t=2s')" style="background-image: url('https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=400');">
+                <div class="play-btn-sm"><i class="fa-solid fa-play"></i></div>
+            </div>
+            <div class="thumb-card" onclick="openVideo('https://www.youtube.com/watch?v=aq-BPG0M4Mg&t=2s')" style="background-image: url('https://images.unsplash.com/photo-1511895426328-dc8714191300?q=80&w=400');">
+                <div class="play-btn-sm"><i class="fa-solid fa-play"></i></div>
+            </div>
+            <div class="thumb-card" onclick="openVideo('https://www.youtube.com/watch?v=aq-BPG0M4Mg&t=2s')" style="background-image: url('https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=400');">
+                <div class="play-btn-sm"><i class="fa-solid fa-play"></i></div>
+            </div>
+            <div class="thumb-card" onclick="openVideo('https://www.youtube.com/embed/dQw4w9WgXcQ')" style="background-image: url('https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?q=80&w=400');">
+                <div class="play-btn-sm"><i class="fa-solid fa-play"></i></div>
+            </div>
+            <div class="thumb-card" onclick="openVideo('https://www.youtube.com/embed/dQw4w9WgXcQ')" style="background-image: url('https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?q=80&w=400');">
+                <div class="play-btn-sm"><i class="fa-solid fa-play"></i></div>
+            </div>
+        </div>
+
+        <p class="bottom-tagline">
+            There's no <strong>GREATER ENDORSEMENT</strong> than when clients become <strong>TRUE BRAND AMBASSADORS</strong>.
+        </p>
+    </section>
+
+    <!-- Section 3: Services We Offer -->
+    <section class="services-section" id="services">
+        <h2>Services We Offer</h2>
+        <p class="services-subtext">
+            We provide a wide range of immigration services, including Study Visas, Work and PR programs for countries like Canada, Australia, USA, and Europe, along with Business Immigration and Investor Visas. Our experts also offer Citizenship Guidance and dedicated Post-Landing Support to ensure a smooth settlement journey.
+        </p>
+
+        <div class="cards-container-wrapper">
+            <div class="nav-arrow left" onclick="scrollGrid('services-grid', -300)"><i class="fa-solid fa-chevron-left"></i></div>
+
+            <div class="services-cards-grid" id="services-grid">
+                <div class="country-card" onclick="scrollToEnquiry()" style="background-image: url('https://images.unsplash.com/photo-1517935706615-2717063c2225?q=80&w=600');">
+                    <div class="card-content">
+                        <div class="flag-circle">
+                            <img src="https://flagcdn.com/w80/ca.png" alt="Canada Flag">
+                        </div>
+                        <span class="country-name">Canada</span>
+                    </div>
+                </div>
+
+                <div class="country-card" onclick="scrollToEnquiry()" style="background-image: url('https://images.unsplash.com/photo-1523482580672-f109ba8cb9be?q=80&w=600');">
+                    <div class="card-content">
+                        <div class="flag-circle">
+                            <img src="https://flagcdn.com/w80/au.png" alt="Australia Flag">
+                        </div>
+                        <span class="country-name">Australia</span>
+                    </div>
+                </div>
+
+                <div class="country-card" onclick="scrollToEnquiry()" style="background-image: url('https://images.unsplash.com/photo-1508433957232-3107f5fd5995?q=80&w=600');">
+                    <div class="card-content">
+                        <div class="flag-circle">
+                            <img src="https://flagcdn.com/w80/us.png" alt="USA Flag">
+                        </div>
+                        <span class="country-name">USA</span>
+                    </div>
+                </div>
+
+                <div class="country-card" onclick="scrollToEnquiry()" style="background-image: url('https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?q=80&w=600');">
+                    <div class="card-content">
+                        <div class="flag-circle">
+                            <img src="https://flagcdn.com/w80/gb.png" alt="UK Flag">
+                        </div>
+                        <span class="country-name">UK</span>
+                    </div>
+                </div>
+
+                <div class="country-card" onclick="scrollToEnquiry()" style="background-image: url('https://images.unsplash.com/photo-1512453979798-5ea266f8880c?q=80&w=600');">
+                    <div class="card-content">
+                        <div class="flag-circle">
+                            <img src="https://flagcdn.com/w80/ae.png" alt="UAE Flag">
+                        </div>
+                        <span class="country-name">UAE</span>
+                    </div>
+                </div>
+
+                <div class="country-card" onclick="scrollToEnquiry()" style="background-image: url('https://images.unsplash.com/photo-1507699622108-4be3abd695ad?q=80&w=600');">
+                    <div class="card-content">
+                        <div class="flag-circle">
+                            <img src="https://flagcdn.com/w80/nz.png" alt="New Zealand Flag">
+                        </div>
+                        <span class="country-name">New Zealand</span>
+                    </div>
+                </div>
+
+                <div class="country-card" onclick="scrollToEnquiry()" style="background-image: url('https://images.unsplash.com/photo-1467269204594-9661b134dd2b?q=80&w=600');">
+                    <div class="card-content">
+                        <div class="flag-circle">
+                            <img src="https://flagcdn.com/w80/eu.png" alt="Europe Flag">
+                        </div>
+                        <span class="country-name">Europe</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nav-arrow right" onclick="scrollGrid('services-grid', 300)"><i class="fa-solid fa-chevron-right"></i></div>
+        </div>
+    </section>
+
+    <!-- Section 4: Insights Hub -->
+    <section class="insights-section" id="insights">
+        <div class="insights-header">
+            <div class="insights-subtitle">"Insights Hub"</div>
+            <h2 class="insights-title">Stories, strategies, and updates that matter</h2>
+            <button class="btn-see-all" onclick="scrollToEnquiry()">See All</button>
+        </div>
+
+        <div class="insights-layout">
+            <div class="insights-hero-banner">
+                <img src="https://giecglobal.com/wp-content/uploads/2026/01/immigration-consultant-in-delhi-ncr.webp" class="plane-illustration" alt="Airplane Illustration" style="filter: invert(1);">
+            </div>
+
+            <div class="blogs-cards-wrapper" id="blogs-grid">
+                <div class="blog-card" onclick="scrollToEnquiry()">
+                    <img src="https://images.unsplash.com/photo-1506973035872-a4ec16b8e8d9?q=80&w=600" class="blog-card-image" alt="Australia PR">
+                    <div class="blog-card-body">
+                        <span class="blog-date"><i class="fa-regular fa-calendar"></i> AUG 31, 2026</span>
+                        <h3 class="blog-card-title">Australia PR After 40: Is Skilled Migration Still Possible in 2026?</h3>
+                    </div>
+                </div>
+
+                <div class="blog-card" onclick="scrollToEnquiry()">
+                    <img src="https://images.unsplash.com/photo-1523482580672-f109ba8cb9be?q=80&w=600" class="blog-card-image" alt="Australia Visa">
+                    <div class="blog-card-body">
+                        <span class="blog-date"><i class="fa-regular fa-calendar"></i> AUG 18, 2026</span>
+                        <h3 class="blog-card-title">Australia Skills in Demand Visa (Subclass 482): Latest Update</h3>
+                    </div>
+                </div>
+
+                <div class="blog-card" onclick="scrollToEnquiry()">
+                    <img src="https://images.unsplash.com/photo-1584515979956-d9f6e5d09982?q=80&w=600" class="blog-card-image" alt="Nurses PR Pathway">
+                    <div class="blog-card-body">
+                        <span class="blog-date"><i class="fa-regular fa-calendar"></i> MAY 04, 2026</span>
+                        <h3 class="blog-card-title">Which Country Has the Best PR Pathway for Nurses in 2026?</h3>
+                    </div>
+                </div>
+            </div>
+
+            <div class="carousel-nav-right">
+                <div class="carousel-circle-btn" onclick="scrollGrid('blogs-grid', -300)"><i class="fa-solid fa-chevron-left"></i></div>
+                <div class="carousel-circle-btn" onclick="scrollGrid('blogs-grid', 300)"><i class="fa-solid fa-chevron-right"></i></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 5: Watch Our Story -->
+    <section class="story-section">
+        <h2 class="story-title">Know Us Better: Watch Our Story</h2>
+        
+        <div class="story-video-card" onclick="openVideo('https://www.youtube.com/embed/dQw4w9WgXcQ')">
+            <div class="story-video-overlay"></div>
+            <div class="story-play-btn">
+                <i class="fa-solid fa-play"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 6: Statistics & Featured Media -->
+    <section class="stats-section">
+        <h3 class="story-footer-heading">Serving Over 1000+ Clients With Trust For 6+ Years</h3>
+        <p class="story-footer-subtext">Three decades of ethical, transparent immigration guidance — backed by real results.</p>
+
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-number">1000+</div>
+                <div class="stat-label">Clients Served</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">6+</div>
+                <div class="stat-label">Years of Legacy</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">100+</div>
+                <div class="stat-label">Visa Categories</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">95%</div>
+                <div class="stat-label">Visa Approval Rate</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">100%</div>
+                <div class="stat-label">Client Satisfaction</div>
+            </div>
+        </div>
+
+        <h2 class="objective-title">Countless Benefit One Objective – Immigration For All</h2>
+        <div class="brand-cards-grid">
+            <div class="brand-card" onclick="scrollToEnquiry()">
+                <span style="font-weight: 800; color: #1a365d; font-size: 18px;">VISA <span style="color: #f39c12;">EXPERTS</span></span>
+            </div>
+            <div class="brand-card" onclick="scrollToEnquiry()">
+                <span style="font-weight: 700; color: #0f766e; font-size: 15px;"><i class="fa-solid fa-users"></i> BUSINESS IMMIGRATION VISAS</span>
+            </div>
+            <div class="brand-card" onclick="scrollToEnquiry()">
+                <span style="font-weight: 800; color: #1e3a8a; font-size: 18px;">JOBS <span style="background: #d9381e; color: white; padding: 2px 6px; border-radius: 3px;">VISAS</span></span>
+            </div>
+            <div class="brand-card" onclick="scrollToEnquiry()">
+                <span style="font-weight: 900; color: #b91c1c; font-size: 22px;">SAE</span>
+            </div>
+        </div>
+
+        <h2 class="featured-title">We Featured In</h2>
+        <div class="media-banner">
+            <span style="font-family: serif; font-weight: bold; font-size: 18px; color: #222;">Hindustan Times</span>
+            <span style="font-weight: 900; font-size: 18px; color: #111;">ANI <small style="font-size: 8px; display: block; font-weight: normal;">South Asia's Leading Multimedia News Agency</small></span>
+            <span style="font-weight: 800; font-size: 16px; color: #b91c1c;"><span style="background:#b91c1c; color:white; padding:1px 4px;">ET</span> THE ECONOMIC TIMES</span>
+            <span style="background:#0f766e; color:white; padding:3px 8px; font-weight:bold; font-size:14px; border-radius:3px;">moneycontrol</span>
+            <span style="font-weight: 900; font-size: 20px; color: #000;">NDTV</span>
+        </div>
+    </section>
+
+    <!-- Section 7: Reviews Carousel & Trustpilot -->
+    <section class="reviews-section">
+        <h2 class="reviews-title">Reviews</h2>
+
+        <div class="reviews-container" id="reviews-grid">
+            <div class="review-card">
+                <div class="review-header">
+                    <div class="avatar-circle"><i class="fa-regular fa-user"></i></div>
+                    <div class="reviewer-name">Devangi Dangar</div>
+                </div>
+                <div class="stars-row">
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    <span class="rating-num">5.0</span>
+                </div>
+                <p class="review-text">
+                    We hired 'Golden Eagle Consultany' for our Greece Golden Visa process, and our experience has been smooth and well-coordinated overall. They guided us throu...
+                </p>
+                <a href="#enquiry" class="read-more-link">Read more</a>
+            </div>
+
+            <div class="review-card">
+                <div class="review-header">
+                    <div class="avatar-circle"><i class="fa-regular fa-user"></i></div>
+                    <div class="reviewer-name">Raj Kurup</div>
+                </div>
+                <div class="stars-row">
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    <span class="rating-num">5.0</span>
+                </div>
+                <p class="review-text">
+                    I had an excellent experience with Golden Eagle Immigration Pvt. Ltd. for my Australian PR process, and I am extremely satisfied with the overall service....
+                </p>
+                <a href="#enquiry" class="read-more-link">Read more</a>
+            </div>
+
+            <div class="review-card">
+                <div class="review-header">
+                    <div class="avatar-circle"><i class="fa-regular fa-user"></i></div>
+                    <div class="reviewer-name">Sanesh Sharma</div>
+                </div>
+                <div class="stars-row">
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    <span class="rating-num">5.0</span>
+                </div>
+                <p class="review-text">
+                    I would like to sincerely thank Golden Eagle Consultancy for their continuous support and guidance throughout my PR journey. From the initial stage to the...
+                </p>
+                <a href="#enquiry" class="read-more-link">Read more</a>
+            </div>
+        </div>
+
+        <div class="pagination-dots">
+            <span class="dot active" onclick="scrollGridToDot('reviews-grid', 0)"></span>
+            <span class="dot" onclick="scrollGridToDot('reviews-grid', 1)"></span>
+            <span class="dot" onclick="scrollGridToDot('reviews-grid', 2)"></span>
+            <span class="dot" onclick="scrollGridToDot('reviews-grid', 3)"></span>
+            <span class="dot" onclick="scrollGridToDot('reviews-grid', 4)"></span>
+        </div>
+
+        <div class="trustpilot-block">
+            <div class="trustpilot-logo">
+                <i class="fa-solid fa-star"></i> Trustpilot
+            </div>
+            <h3 class="trustpilot-heading">Trusted by clients on Trustpilot</h3>
+            <button class="btn-trustpilot" onclick="scrollToEnquiry()">
+                Read our client reviews <i class="fa-solid fa-arrow-right"></i>
+            </button>
+        </div>
+    </section>
+
+    <!-- Section 8: Enquiry Section -->
+    <section class="enquiry-section" id="enquiry">
+        <div class="enquiry-left">
+            <h2 class="enquiry-heading-main">You have Questions,<br>We have Answers.</h2>
+            <p class="enquiry-subtext">Our team is available 24/7 to assist.</p>
+
+            <h3 class="location-title">Location</h3>
+            <p class="head-office-label">Head Office:</p>
+            <p class="office-address">
+                Golden Eagle Consultancy Immigration Services Pvt. Ltd. Jaito Road, Near Red Light Chowk, Near Relaxo Showroom, Gurdwara Bazar, Kotkapura, Punjab 151204
+            </p>
+
+            <div class="contact-detail">
+                <i class="fa-regular fa-envelope"></i> Email: web@abhinav.com
+            </div>
+            <div class="contact-detail">
+                <i class="fa-solid fa-phone"></i> Phone: +91-8595338595
+            </div>
+        </div>
+
+        <div class="enquiry-form-card">
+            <h3 class="form-title">How may I help you today?</h3>
+            <form onsubmit="handleFormSubmit(event)">
+                <div class="form-row">
+                    <div class="form-group">
+                        <input type="text" class="form-control" placeholder="Full Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" class="form-control" placeholder="Email" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <input type="text" class="form-control" placeholder="City" required>
+                    </div>
+                    <div class="form-group phone-input-group">
+                        <select class="form-control phone-prefix">
+                            <option value="+91">IN +91</option>
+                            <option value="+1">US +1</option>
+                            <option value="+44">UK +44</option>
+                        </select>
+                        <input type="tel" class="form-control phone-number" placeholder="Phone Num" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <input type="number" class="form-control" placeholder="Age" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" class="form-control" placeholder="Occupation" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <select class="form-control" required>
+                            <option value="" disabled selected hidden>Qualification</option>
+                            <option value="bachelors">Bachelor's Degree</option>
+                            <option value="masters">Master's Degree</option>
+                            <option value="phd">PhD / Doctorate</option>
+                            <option value="diploma">Diploma</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" class="form-control" placeholder="Work Experience" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <select class="form-control" required>
+                            <option value="" disabled selected hidden>Visa Type</option>
+                            <option value="pr">PR Visa</option>
+                            <option value="work">Work Visa</option>
+                            <option value="study">Study Visa</option>
+                            <option value="business">Business / Investor Visa</option>
+                            <option value="tourist">Tourist / Visit Visa</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <select class="form-control" required>
+                            <option value="" disabled selected hidden>Country Applied</option>
+                            <option value="canada">Canada</option>
+                            <option value="australia">Australia</option>
+                            <option value="usa">USA</option>
+                            <option value="uk">UK</option>
+                            <option value="europe">Europe</option>
+                            <option value="uae">UAE</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <textarea class="form-control" placeholder="Message"></textarea>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn-form-submit">Submit</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Section 9: Site Footer -->
+    <footer class="site-footer">
+        <div class="footer-content">
+            <div class="footer-col footer-col-about">
+                <div class="footer-logo" onclick="scrollToTop()" style="cursor:pointer;">
+                    <div class="logo-container">
+                        <div>
+                            <span class="logo-est">Estd. 1994</span>
+                            <span class="logo-text">abhinav</span>
+                            <span class="logo-tagline">Partnering Life Changing Decisions</span>
+                        </div>
+                    </div>
+                </div>
+                <p>
+                    With 32+ years of experience, Abhinav is a trusted leader in providing innovative immigration and global mobility solutions. Our expertise spans visa processing, relocation services, and compliance support.
+                </p>
+                <div class="footer-socials">
+                    <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                </div>
+                <div class="footer-trustpilot-badge" onclick="scrollToEnquiry()">
+                    <i class="fa-solid fa-star"></i> Trustpilot
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h3>Immigration</h3>
+                <ul class="footer-links-list">
+                    <li><a href="#services">Canada Immigration</a></li>
+                    <li><a href="#services">Australia Immigration</a></li>
+                    <li><a href="#services">USA EB-5 Investor Visa</a></li>
+                    <li><a href="#services">UK & Europe Business Visas</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul class="footer-links-list">
+                    <li><a href="#enquiry">Track Application</a></li>
+                    <li><a href="#enquiry">FAQs</a></li>
+                    <li><a href="#enquiry">Careers</a></li>
+                    <li><a href="#enquiry">Holiday List</a></li>
+                    <li><a href="#enquiry">Privacy Policy</a></li>
+                    <li><a href="#enquiry">Terms & Conditions</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Contact Info</h3>
+                <div class="contact-info-list">
+                    <div class="contact-info-item">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <span>Golden Eagle Consultancy Services Pvt. Ltd. , Jaito Road, Near Red Light Chowk, Near Relaxo Showroom, Gurdwara Bazar, Kotkapura, Punjab 151204</span>
+                    </div>
+                    <div class="contact-info-item">
+                        <i class="fa-solid fa-phone"></i>
+                        <span>Phone: +91-8595338595</span>
+                    </div>
+                    <div class="contact-info-item">
+                        <i class="fa-regular fa-envelope"></i>
+                        <span>Email: web@abhinav.com</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <hr class="footer-divider">
+
+        <div class="footer-bottom">
+            © 2026 <strong>Golden Eagle Consultancy</strong> | Powered by <strong>TheYouthTalks</strong> | All rights reserved
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Widget -->
+    <a href="https://wa.me/918595338595" target="_blank" class="whatsapp-float">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- Video Modal Container -->
+    <div class="video-modal" id="videoModal" onclick="closeVideo()">
+        <div class="video-modal-content" onclick="event.stopPropagation()">
+            <span class="video-modal-close" onclick="closeVideo()">&times;</span>
+            <iframe id="videoIframe" src="" allowfullscreen></iframe>
+        </div>
+    </div>
+
+    <!-- External Script -->
+    <script src="script.js"></script>
+</body>
+</html>
