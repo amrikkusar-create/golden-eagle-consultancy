@@ -2532,3 +2532,20 @@ header {
         flex-basis: 210px;
     }
 }
+
+
+/* Simple black text on a clean white header */
+header { background: #fff !important; color: #111 !important; box-shadow: 0 1px 4px rgba(0,0,0,.08); }
+header .logo-text, header .logo-est, header .logo-tagline,
+header nav a, header .btn-outline, header .btn-pay,
+header .phone-circle, header .country-select, header .country-select i {
+    color: #111 !important;
+}
+header .btn-outline, header .btn-pay, header .phone-circle, header .country-select {
+    background: #fff !important;
+    border: 1px solid #d8d8d8;
+    border-radius: 4px;
+    box-shadow: none;
+}
+header nav a:hover { color: #444 !important; }
+header .btn-outline:hover, header .btn-pay:hover { background: #f7f7f7 !important; }
