@@ -2477,3 +2477,51 @@ header {
         background: rgba(255,255,255,.98);
     }
 }
+
+
+/* Customer's Speak: smaller featured video and wider thumbnail previews */
+#customer-speak .main-testimonial {
+    align-items: center;
+    gap: clamp(28px, 4vw, 56px);
+}
+
+#customer-speak .video-card-large {
+    width: min(36vw, 390px);
+    max-width: 390px;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    flex: 0 1 390px;
+}
+
+#customer-speak .thumbnails-row {
+    gap: 18px;
+}
+
+#customer-speak .thumb-card {
+    width: 220px;
+    height: 124px;
+    flex: 0 0 220px;
+    aspect-ratio: 16 / 9;
+}
+
+@media (max-width: 767px) {
+    #customer-speak .main-testimonial {
+        align-items: center;
+    }
+
+    #customer-speak .video-card-large {
+        width: min(84vw, 390px);
+        max-width: 390px;
+        flex: 0 1 auto;
+    }
+
+    #customer-speak .thumbnails-row {
+        gap: 12px;
+    }
+
+    #customer-speak .thumb-card {
+        width: 180px;
+        height: 102px;
+        flex-basis: 180px;
+    }
+}
