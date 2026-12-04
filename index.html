@@ -69,50 +69,44 @@
     </section>
 
     <!-- Section 2: Customer's Speak -->
-    <section class="testimonials-section">
+    <section class="testimonials-section" id="customer-speak">
         <div class="side-bar"></div>
 
         <div class="badge-pill">Customer's Speak</div>
 
         <div class="main-testimonial">
-            <div class="video-card-large" onclick="openVideo('https://www.youtube.com/watch?v=1t4Od36pQa8')">
+            <div class="video-card-large" id="main-video-card" role="button" tabindex="0"
+                 aria-label="Play selected customer testimonial" onclick="playActiveVideo()"
+                 onkeydown="if(event.key === 'Enter' || event.key === ' ') { event.preventDefault(); playActiveVideo(); }">
                 <div class="video-overlay"></div>
                 <div class="play-btn">
                     <i class="fa-solid fa-play"></i>
                 </div>
-                <div class="video-caption">And I would sincerely want</div>
+                <div class="video-caption" id="main-video-caption">And I would sincerely want</div>
+                <button class="testimonial-slide-arrow testimonial-slide-prev" type="button"
+                        aria-label="Previous testimonial" onclick="event.stopPropagation(); changeVideoSlide(-1)">
+                    <i class="fa-solid fa-chevron-left"></i>
+                </button>
+                <button class="testimonial-slide-arrow testimonial-slide-next" type="button"
+                        aria-label="Next testimonial" onclick="event.stopPropagation(); changeVideoSlide(1)">
+                    <i class="fa-solid fa-chevron-right"></i>
+                </button>
             </div>
 
             <div class="testimonial-text-content">
                 <h2 class="testimonial-title">
                     Trusted by families for over <span>5+ years</span>
                 </h2>
-                <p class="testimonial-desc">
-                    At Golden Eagle Consultany, success isn't measured by numbers alone — it's reflected in the confidence, relief, and happiness of our clients.
+                <p class="testimonial-desc" id="video-desc-1">
+                    At Golden Eagle Consultancy, success isn't measured by numbers alone — it's reflected in the confidence, relief, and happiness of our clients.
                 </p>
-                <p class="testimonial-desc">
+                <p class="testimonial-desc" id="video-desc-2">
                     Their journeys speak of our <strong>integrity</strong>, <strong>credibility</strong>, and <strong>commitment</strong>.
                 </p>
             </div>
         </div>
 
-        <div class="thumbnails-row">
-            <div class="thumb-card" onclick="openVideo('https://www.youtube.com/watch?v=aq-BPG0M4Mg&t=2s')" style="background-image: url('https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=400');">
-                <div class="play-btn-sm"><i class="fa-solid fa-play"></i></div>
-            </div>
-            <div class="thumb-card" onclick="openVideo('https://www.youtube.com/watch?v=aq-BPG0M4Mg&t=2s')" style="background-image: url('https://images.unsplash.com/photo-1511895426328-dc8714191300?q=80&w=400');">
-                <div class="play-btn-sm"><i class="fa-solid fa-play"></i></div>
-            </div>
-            <div class="thumb-card" onclick="openVideo('https://www.youtube.com/watch?v=aq-BPG0M4Mg&t=2s')" style="background-image: url('https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=400');">
-                <div class="play-btn-sm"><i class="fa-solid fa-play"></i></div>
-            </div>
-            <div class="thumb-card" onclick="openVideo('https://www.youtube.com/embed/dQw4w9WgXcQ')" style="background-image: url('https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?q=80&w=400');">
-                <div class="play-btn-sm"><i class="fa-solid fa-play"></i></div>
-            </div>
-            <div class="thumb-card" onclick="openVideo('https://www.youtube.com/embed/dQw4w9WgXcQ')" style="background-image: url('https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?q=80&w=400');">
-                <div class="play-btn-sm"><i class="fa-solid fa-play"></i></div>
-            </div>
-        </div>
+        <div class="thumbnails-row" id="video-thumbnails" aria-label="Choose a customer testimonial"></div>
 
         <p class="bottom-tagline">
             There's no <strong>GREATER ENDORSEMENT</strong> than when clients become <strong>TRUE BRAND AMBASSADORS</strong>.
