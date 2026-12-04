@@ -2377,3 +2377,9 @@ button:focus-visible, a:focus-visible, [role="button"]:focus-visible {
     .enquiry-form-card { border-radius: 18px; }
     footer.site-footer { border-top-width: 2px; }
 }
+
+
+/* Statistics section heading: H2 with regular, non-bold weight */
+.stats-section .story-footer-heading {
+    font-weight: 400;
+}
