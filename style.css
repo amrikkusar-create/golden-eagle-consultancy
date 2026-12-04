@@ -1524,7 +1524,7 @@ footer.site-footer {
         margin-bottom: 25px;
     }
     .story-play-btn { width: 50px; height: 50px; font-size: 17px; }
-    .story-footer-heading { font-size: 19px; }
+    .story-footer-heading { font-size: 17px; }
     .story-footer-subtext { margin-bottom: 28px; }
 
     .stats-section { padding: 16px 16px 42px; }
@@ -2197,7 +2197,7 @@ nav a:hover::after { right: 0; }
 }
 .story-video-card:hover .story-play-btn { background: var(--ge-gold-light); transform: scale(1.08); }
 .stats-section { padding-top: 48px; }
-.story-footer-heading { color: var(--ge-navy); font-size: clamp(22px, 2.6vw, 32px); }
+.story-footer-heading { color: var(--ge-navy); font-size: clamp(18px, 2vw, 26px); }
 .story-footer-subtext { color: var(--ge-muted); }
 .stat-card {
     border: 1px solid #e8edf2;
