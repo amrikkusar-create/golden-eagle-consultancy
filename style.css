@@ -2837,3 +2837,76 @@ nav a:hover::after {
         flex-basis: 86vw;
     }
 }
+
+
+/* Reviews: add comfortable side margins and a more natural, readable card layout */
+.reviews-section {
+    box-sizing: border-box;
+    padding-left: clamp(20px, 4vw, 56px);
+    padding-right: clamp(20px, 4vw, 56px);
+}
+
+.reviews-section .reviews-container {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 1120px;
+    margin-left: auto;
+    margin-right: auto;
+    gap: 22px;
+    padding: 14px 2px 20px;
+}
+
+.reviews-section .review-card {
+    padding: 26px 24px;
+    border: 1px solid #e6ebf0;
+    border-radius: 18px;
+    background: #fff;
+    box-shadow: 0 6px 20px rgba(16, 42, 67, 0.055);
+    text-align: left;
+}
+
+.reviews-section .review-header {
+    align-items: center;
+    gap: 12px;
+}
+
+.reviews-section .reviewer-name {
+    font-size: 15px;
+    line-height: 1.35;
+    letter-spacing: 0;
+}
+
+.reviews-section .review-text {
+    font-size: 14px;
+    line-height: 1.75;
+    color: #526273;
+    overflow-wrap: anywhere;
+}
+
+.reviews-section .review-card:hover {
+    transform: translateY(-3px);
+    border-color: #d9e1e9;
+    box-shadow: 0 12px 26px rgba(16, 42, 67, 0.09);
+}
+
+@media (max-width: 767px) {
+    .reviews-section {
+        padding-left: 18px;
+        padding-right: 18px;
+    }
+
+    .reviews-section .reviews-container {
+        width: 100%;
+        max-width: 100%;
+        margin-left: auto;
+        margin-right: auto;
+        gap: 14px;
+        padding: 10px 2px 18px;
+    }
+
+    .reviews-section .review-card {
+        flex-basis: 100%;
+        max-width: 100%;
+        padding: 22px 20px;
+    }
+}
