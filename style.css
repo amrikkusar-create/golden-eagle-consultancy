@@ -1636,3 +1636,23 @@ footer.site-footer {
     .testimonial-slide-prev { left: 9px; }
     .testimonial-slide-next { right: 9px; }
 }
+
+
+/* Keep the testimonial video fixed while the thumbnail strip slides */
+.thumbnails-row {
+    width: min(900px, calc(100% - 40px));
+    margin-left: auto;
+    margin-right: auto;
+    justify-content: flex-start;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+}
+.thumbnails-row::-webkit-scrollbar { display: none; }
+@media (max-width: 767px) {
+    .thumbnails-row {
+        width: auto;
+        max-width: none;
+        justify-content: flex-start;
+    }
+}
