@@ -1734,3 +1734,52 @@ h3 {
     .media-logo small { font-size: 10px !important; }
     .media-banner-track { animation-duration: 13s; }
 }
+
+
+/* Desktop: reduce side gutters so sections use the available screen width */
+@media (min-width: 1101px) {
+    .testimonials-section,
+    .services-section,
+    .insights-section,
+    .story-section,
+    .stats-section,
+    .reviews-section {
+        width: 100%;
+        max-width: none;
+        margin-left: 0;
+        margin-right: 0;
+        padding-left: clamp(24px, 2.5vw, 40px);
+        padding-right: clamp(24px, 2.5vw, 40px);
+    }
+
+    .main-testimonial {
+        width: 100%;
+    }
+
+    .video-card-large {
+        width: min(44vw, 620px);
+        height: auto;
+        aspect-ratio: 16 / 9;
+    }
+
+    .testimonial-text-content {
+        flex: 1;
+        max-width: none;
+    }
+
+    .services-cards-grid,
+    .insights-layout,
+    .reviews-container {
+        width: 100%;
+    }
+
+    .enquiry-section {
+        width: 100%;
+        padding-left: clamp(40px, 4vw, 72px);
+        padding-right: clamp(40px, 4vw, 72px);
+    }
+
+    footer.site-footer {
+        width: 100%;
+    }
+}
