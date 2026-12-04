@@ -116,6 +116,42 @@ setInterval(() => {
 }, 2000);
 
 
+// --- Reviews carousel navigation ---
+function getReviewsGrid() {
+    return document.getElementById('reviews-grid');
+}
+
+function changeReviewsSlide(direction) {
+    const grid = getReviewsGrid();
+    if (!grid) return;
+    const card = grid.querySelector('.review-card');
+    if (!card) return;
+    const gap = parseFloat(getComputedStyle(grid).columnGap || getComputedStyle(grid).gap) || 0;
+    grid.scrollBy({ left: direction * (card.getBoundingClientRect().width + gap), behavior: 'smooth' });
+}
+
+function scrollGridToDot(gridId, index) {
+    const grid = document.getElementById(gridId);
+    if (!grid) return;
+    const cards = grid.querySelectorAll('.review-card');
+    if (!cards.length) return;
+    const target = cards[Math.min(index, cards.length - 1)];
+    grid.scrollTo({ left: target.offsetLeft - cards[0].offsetLeft, behavior: 'smooth' });
+}
+
+function updateReviewsDots() {
+    const grid = getReviewsGrid();
+    if (!grid) return;
+    const cards = [...grid.querySelectorAll('.review-card')];
+    const dots = document.querySelectorAll('.reviews-carousel-controls .dot');
+    if (!cards.length || !dots.length) return;
+    const current = cards.reduce((best, card, index) => {
+        const distance = Math.abs(card.getBoundingClientRect().left - grid.getBoundingClientRect().left);
+        return distance < best.distance ? { index, distance } : best;
+    }, { index: 0, distance: Infinity }).index;
+    dots.forEach((dot, index) => dot.classList.toggle('active', index === current));
+}
+
 // --- Flags Slideshow Logic ---
 let flagIndex = 0;
 
@@ -220,4 +256,9 @@ function handleFormSubmit(e) {
 // Initialize components when DOM is ready
 document.addEventListener('DOMContentLoaded', () => {
     initVideoSlideshow();
+    const reviewsGrid = getReviewsGrid();
+    if (reviewsGrid) {
+        reviewsGrid.addEventListener('scroll', updateReviewsDots, { passive: true });
+        updateReviewsDots();
+    }
 });

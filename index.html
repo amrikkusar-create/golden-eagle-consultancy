@@ -366,12 +366,18 @@
             </div>
         </div>
 
-        <div class="pagination-dots">
-            <span class="dot active" onclick="scrollGridToDot('reviews-grid', 0)"></span>
-            <span class="dot" onclick="scrollGridToDot('reviews-grid', 1)"></span>
-            <span class="dot" onclick="scrollGridToDot('reviews-grid', 2)"></span>
-            <span class="dot" onclick="scrollGridToDot('reviews-grid', 3)"></span>
-            <span class="dot" onclick="scrollGridToDot('reviews-grid', 4)"></span>
+        <div class="reviews-carousel-controls" aria-label="Review navigation">
+            <button class="review-nav-btn" type="button" aria-label="Previous reviews" onclick="changeReviewsSlide(-1)">
+                <i class="fa-solid fa-chevron-left"></i>
+            </button>
+            <div class="pagination-dots" aria-label="Choose review position">
+                <span class="dot active" role="button" tabindex="0" aria-label="Show review 1" onclick="scrollGridToDot('reviews-grid', 0)"></span>
+                <span class="dot" role="button" tabindex="0" aria-label="Show review 2" onclick="scrollGridToDot('reviews-grid', 1)"></span>
+                <span class="dot" role="button" tabindex="0" aria-label="Show review 3" onclick="scrollGridToDot('reviews-grid', 2)"></span>
+            </div>
+            <button class="review-nav-btn" type="button" aria-label="Next reviews" onclick="changeReviewsSlide(1)">
+                <i class="fa-solid fa-chevron-right"></i>
+            </button>
         </div>
 
         <div class="trustpilot-block">
