@@ -2755,3 +2755,12 @@ nav a:hover::after {
         font-size: clamp(20px, 2.1vw, 26px);
     }
 }
+
+
+/* Use a lighter font weight for the statistics figures and labels */
+.stats-section .stat-number {
+    font-weight: 600;
+}
+.stats-section .stat-label {
+    font-weight: 500;
+}
