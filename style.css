@@ -2692,3 +2692,15 @@ header .header-actions .phone-circle {
     border: 1px solid #dddddd;
     box-shadow: none;
 }
+
+
+/* Remove orange underline accents from headings and navigation */
+h1, h2, h3, h4, h5, h6 {
+    text-decoration: none !important;
+}
+
+nav a::after,
+nav a:hover::after {
+    display: none !important;
+    content: none !important;
+}
