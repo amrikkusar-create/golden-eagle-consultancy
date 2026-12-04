@@ -2477,3 +2477,58 @@ header {
         background: rgba(255,255,255,.98);
     }
 }
+
+
+/* Customer's Speak: compact main video and wider mini-video thumbnails */
+.testimonials-section .main-testimonial {
+    gap: 32px;
+}
+
+.testimonials-section .video-card-large {
+    width: 380px;
+    height: 214px;
+    flex: 0 0 380px;
+}
+
+.testimonials-section .thumbnails-row {
+    gap: 18px;
+}
+
+.testimonials-section .thumb-card {
+    width: 220px;
+    height: 124px;
+    flex: 0 0 220px;
+    aspect-ratio: 16 / 9;
+}
+
+@media (max-width: 767px) {
+    .testimonials-section .main-testimonial {
+        flex-direction: column;
+        align-items: center;
+        gap: 24px;
+    }
+
+    .testimonials-section .video-card-large {
+        width: 100%;
+        max-width: 420px;
+        height: auto;
+        aspect-ratio: 16 / 9;
+        flex: 0 1 auto;
+    }
+
+    .testimonials-section .testimonial-text-content {
+        width: 100%;
+        max-width: 550px;
+    }
+
+    .testimonials-section .thumbnails-row {
+        justify-content: flex-start;
+        gap: 14px;
+    }
+
+    .testimonials-section .thumb-card {
+        width: 210px;
+        height: 118px;
+        flex-basis: 210px;
+    }
+}
