@@ -20,13 +20,6 @@ const videoData = [
         embedUrl: "https://www.youtube.com/embed/QCLgsp6zcmo?autoplay=1"
     },
     {
-        bg: "https://img.youtube.com/vi/HXj9QYabiCo/hqdefault.jpg",
-        caption: "Golden Eagle Consultancy — Client Testimonial",
-        desc1: "Watch a client testimonial about their experience with Golden Eagle Consultancy.",
-        desc2: "Select the video to watch the full testimonial.",
-        embedUrl: "https://www.youtube.com/embed/HXj9QYabiCo?autoplay=1"
-    },
-    {
         bg: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=1000",
         caption: "And I would sincerely want",
         desc1: "At Abhinav Immigration, success isn't measured by numbers alone — it's reflected in the confidence, relief, and happiness of our clients.",
