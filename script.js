@@ -121,35 +121,81 @@ function getReviewsGrid() {
     return document.getElementById('reviews-grid');
 }
 
+function getReviewsPerPage() {
+    return window.matchMedia('(max-width: 767px)').matches ? 1 : 3;
+}
+
+function getReviewsPageCount() {
+    const grid = getReviewsGrid();
+    return grid ? Math.ceil(grid.querySelectorAll('.review-card').length / getReviewsPerPage()) : 0;
+}
+
+function renderReviewsDots() {
+    const dotsContainer = document.querySelector('.reviews-carousel-controls .pagination-dots');
+    if (!dotsContainer) return;
+    const pages = getReviewsPageCount();
+    dotsContainer.innerHTML = '';
+    for (let page = 0; page < pages; page++) {
+        const dot = document.createElement('span');
+        dot.className = 'dot' + (page === 0 ? ' active' : '');
+        dot.setAttribute('role', 'button');
+        dot.setAttribute('tabindex', '0');
+        dot.setAttribute('aria-label', 'Show review page ' + (page + 1));
+        dot.addEventListener('click', () => scrollGridToDot('reviews-grid', page));
+        dot.addEventListener('keydown', event => {
+            if (event.key === 'Enter' || event.key === ' ') {
+                event.preventDefault();
+                scrollGridToDot('reviews-grid', page);
+            }
+        });
+        dotsContainer.appendChild(dot);
+    }
+}
+
 function changeReviewsSlide(direction) {
     const grid = getReviewsGrid();
     if (!grid) return;
     const card = grid.querySelector('.review-card');
     if (!card) return;
     const gap = parseFloat(getComputedStyle(grid).columnGap || getComputedStyle(grid).gap) || 0;
-    grid.scrollBy({ left: direction * (card.getBoundingClientRect().width + gap), behavior: 'smooth' });
+    const step = (card.getBoundingClientRect().width + gap) * getReviewsPerPage();
+    const maxScroll = grid.scrollWidth - grid.clientWidth;
+    const next = grid.scrollLeft + direction * step;
+    grid.scrollTo({ left: next < 0 ? maxScroll : next > maxScroll + 2 ? 0 : next, behavior: 'smooth' });
 }
 
-function scrollGridToDot(gridId, index) {
+function scrollGridToDot(gridId, page) {
     const grid = document.getElementById(gridId);
     if (!grid) return;
-    const cards = grid.querySelectorAll('.review-card');
-    if (!cards.length) return;
-    const target = cards[Math.min(index, cards.length - 1)];
-    grid.scrollTo({ left: target.offsetLeft - cards[0].offsetLeft, behavior: 'smooth' });
+    const card = grid.querySelector('.review-card');
+    if (!card) return;
+    const gap = parseFloat(getComputedStyle(grid).columnGap || getComputedStyle(grid).gap) || 0;
+    const step = (card.getBoundingClientRect().width + gap) * getReviewsPerPage();
+    grid.scrollTo({ left: page * step, behavior: 'smooth' });
 }
 
 function updateReviewsDots() {
     const grid = getReviewsGrid();
     if (!grid) return;
-    const cards = [...grid.querySelectorAll('.review-card')];
+    const card = grid.querySelector('.review-card');
     const dots = document.querySelectorAll('.reviews-carousel-controls .dot');
-    if (!cards.length || !dots.length) return;
-    const current = cards.reduce((best, card, index) => {
-        const distance = Math.abs(card.getBoundingClientRect().left - grid.getBoundingClientRect().left);
-        return distance < best.distance ? { index, distance } : best;
-    }, { index: 0, distance: Infinity }).index;
-    dots.forEach((dot, index) => dot.classList.toggle('active', index === current));
+    if (!card || !dots.length) return;
+    const gap = parseFloat(getComputedStyle(grid).columnGap || getComputedStyle(grid).gap) || 0;
+    const step = (card.getBoundingClientRect().width + gap) * getReviewsPerPage();
+    const currentPage = Math.min(dots.length - 1, Math.round(grid.scrollLeft / step));
+    dots.forEach((dot, index) => dot.classList.toggle('active', index === currentPage));
+}
+
+function initReviewsCarousel() {
+    const grid = getReviewsGrid();
+    if (!grid) return;
+    renderReviewsDots();
+    grid.addEventListener('scroll', updateReviewsDots, { passive: true });
+    window.addEventListener('resize', () => {
+        renderReviewsDots();
+        updateReviewsDots();
+    });
+    updateReviewsDots();
 }
 
 // --- Flags Slideshow Logic ---
@@ -256,9 +302,5 @@ function handleFormSubmit(e) {
 // Initialize components when DOM is ready
 document.addEventListener('DOMContentLoaded', () => {
     initVideoSlideshow();
-    const reviewsGrid = getReviewsGrid();
-    if (reviewsGrid) {
-        reviewsGrid.addEventListener('scroll', updateReviewsDots, { passive: true });
-        updateReviewsDots();
-    }
+    initReviewsCarousel();
 });
