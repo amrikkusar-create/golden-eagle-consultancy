@@ -109,10 +109,27 @@ function playActiveVideo() {
     openVideo(videoData[currentVideoIndex].embedUrl);
 }
 
-// Auto Cycle Video Testimonials every 2 seconds
+// Auto-slide the five thumbnail previews every 2 seconds.
+// The main testimonial stays on the selected video until the user chooses another.
 setInterval(() => {
-    currentVideoIndex = (currentVideoIndex + 1) % videoData.length;
-    updateVideoMainCard();
+    const thumbContainer = document.getElementById('video-thumbnails');
+    if (!thumbContainer) return;
+
+    const firstThumb = thumbContainer.querySelector('.thumb-card');
+    if (!firstThumb) return;
+
+    const styles = window.getComputedStyle(thumbContainer);
+    const gap = parseFloat(styles.columnGap || styles.gap) || 0;
+    const step = firstThumb.getBoundingClientRect().width + gap;
+    const maxScroll = thumbContainer.scrollWidth - thumbContainer.clientWidth;
+
+    if (maxScroll <= 0) return;
+
+    if (thumbContainer.scrollLeft + step >= maxScroll - 4) {
+        thumbContainer.scrollTo({ left: 0, behavior: 'smooth' });
+    } else {
+        thumbContainer.scrollBy({ left: step, behavior: 'smooth' });
+    }
 }, 2000);
 
 
