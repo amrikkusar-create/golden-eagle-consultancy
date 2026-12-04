@@ -1,0 +1,209 @@
+// --- Smooth Navigation ---
+function scrollToEnquiry() {
+    const enquirySection = document.getElementById('enquiry');
+    if (enquirySection) {
+        enquirySection.scrollIntoView({ behavior: 'smooth' });
+    }
+}
+
+function scrollToTop() {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+// --- Video Customer Speak Slideshow Logic ---
+const videoData = [
+    {
+        bg: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=1000",
+        caption: "And I would sincerely want",
+        desc1: "At Abhinav Immigration, success isn't measured by numbers alone — it's reflected in the confidence, relief, and happiness of our clients.",
+        desc2: "Their journeys speak of our <strong>integrity</strong>, <strong>credibility</strong>, and <strong>commitment</strong>.",
+        embedUrl: "https://www.youtube.com/embed/dQw4w9WgXcQ"
+    },
+    {
+        bg: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=1000",
+        caption: "A seamless Canada PR Journey",
+        desc1: "Getting my PR visa was completely effortless with Abhinav. The guidance from their team was top-notch throughout.",
+        desc2: "Highly recommended for anyone aiming for <strong>Canada Migration</strong>.",
+        embedUrl: "https://www.youtube.com/embed/dQw4w9WgXcQ"
+    },
+    {
+        bg: "https://images.unsplash.com/photo-1511895426328-dc8714191300?q=80&w=1000",
+        caption: "Australian PR Approved in Record Time",
+        desc1: "From skill assessment to visa grant, Abhinav provided transparent advice and step-by-step documentation help.",
+        desc2: "Grateful for their <strong>professionalism</strong> and <strong>prompt support</strong>.",
+        embedUrl: "https://www.youtube.com/embed/dQw4w9WgXcQ"
+    },
+    {
+        bg: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=1000",
+        caption: "Greece Golden Visa Success Story",
+        desc1: "Investing overseas can be scary, but Abhinav made the Golden Visa process straightforward and secure.",
+        desc2: "Truly a trusted partner for <strong>Business Investors</strong>.",
+        embedUrl: "https://www.youtube.com/embed/dQw4w9WgXcQ"
+    },
+    {
+        bg: "https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?q=80&w=1000",
+        caption: "UK Work Visa Guidance Excellence",
+        desc1: "Their expertise in employment pathways made my UK transition smooth and worry-free.",
+        desc2: "Thank you for making my dream a <strong>living reality</strong>.",
+        embedUrl: "https://www.youtube.com/embed/dQw4w9WgXcQ"
+    }
+];
+
+let currentVideoIndex = 0;
+
+function initVideoSlideshow() {
+    const thumbContainer = document.getElementById('video-thumbnails');
+    if (!thumbContainer) return;
+
+    thumbContainer.innerHTML = '';
+    videoData.forEach((item, idx) => {
+        const thumb = document.createElement('div');
+        thumb.className = `thumb-card ${idx === currentVideoIndex ? 'active-thumb' : ''}`;
+        thumb.style.backgroundImage = `url('${item.bg}')`;
+        thumb.onclick = () => selectVideoSlide(idx);
+        thumb.innerHTML = `<div class="play-btn-sm"><i class="fa-solid fa-play"></i></div>`;
+        thumbContainer.appendChild(thumb);
+    });
+
+    updateVideoMainCard();
+}
+
+function selectVideoSlide(idx) {
+    currentVideoIndex = idx;
+    updateVideoMainCard();
+}
+
+function updateVideoMainCard() {
+    const activeData = videoData[currentVideoIndex];
+    const mainCard = document.getElementById('main-video-card');
+    const mainCaption = document.getElementById('main-video-caption');
+    const desc1 = document.getElementById('video-desc-1');
+    const desc2 = document.getElementById('video-desc-2');
+
+    if (mainCard) mainCard.style.backgroundImage = `url('${activeData.bg}')`;
+    if (mainCaption) mainCaption.innerText = activeData.caption;
+    if (desc1) desc1.innerHTML = activeData.desc1;
+    if (desc2) desc2.innerHTML = activeData.desc2;
+
+    const thumbs = document.querySelectorAll('.thumb-card');
+    thumbs.forEach((t, i) => {
+        t.classList.toggle('active-thumb', i === currentVideoIndex);
+    });
+}
+
+function playActiveVideo() {
+    openVideo(videoData[currentVideoIndex].embedUrl);
+}
+
+// Auto Cycle Video Testimonials every 6 seconds
+setInterval(() => {
+    currentVideoIndex = (currentVideoIndex + 1) % videoData.length;
+    updateVideoMainCard();
+}, 6000);
+
+
+// --- Flags Slideshow Logic ---
+let flagIndex = 0;
+
+function slideFlags(direction) {
+    const grid = document.getElementById('services-grid');
+    if (!grid) return;
+
+    const cardWidth = 175; // Card width + gap
+    const totalCards = grid.children.length;
+    flagIndex = (flagIndex + direction + totalCards) % totalCards;
+
+    grid.scrollTo({
+        left: flagIndex * cardWidth,
+        behavior: 'smooth'
+    });
+}
+
+// Auto Cycle Flags every 3.5 seconds
+setInterval(() => {
+    slideFlags(1);
+}, 3500);
+
+
+// --- Horizontal Grid Scroll Handlers ---
+function scrollGrid(gridId, distance) {
+    const grid = document.getElementById(gridId);
+    if (grid) {
+        grid.scrollBy({ left: distance, behavior: 'smooth' });
+    }
+}
+
+function scrollGridToDot(gridId, index) {
+    const grid = document.getElementById(gridId);
+    if (grid) {
+        grid.scrollTo({ left: index * 340, behavior: 'smooth' });
+    }
+}
+
+
+// --- Hero Banner Carousel Logic ---
+const heroSlides = [
+    {
+        title: "Crafting Immigration<br>Journeys Since 1994",
+        subtitle: "Powered By Experience",
+        bg: "linear-gradient(rgba(15, 23, 42, 0.65), rgba(15, 23, 42, 0.65)), url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=2070&auto=format&fit=crop')"
+    },
+    {
+        title: "EXPERTLY NAVIGATED<br>SEAMLESSLY DELIVERED",
+        subtitle: "YOUR IMMIGRATION PARTNER SINCE 1994",
+        bg: "linear-gradient(rgba(15, 23, 42, 0.75), rgba(15, 23, 42, 0.75)), url('https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?q=80&w=2000&auto=format&fit=crop')"
+    }
+];
+
+let currentHeroSlide = 0;
+
+function changeHeroSlide(direction) {
+    currentHeroSlide = (currentHeroSlide + direction + heroSlides.length) % heroSlides.length;
+    const slide = heroSlides[currentHeroSlide];
+    
+    const heroBg = document.getElementById('hero-bg');
+    const heroTitle = document.getElementById('hero-title');
+    const heroSubtitle = document.getElementById('hero-subtitle');
+
+    if (heroBg) heroBg.style.backgroundImage = slide.bg;
+    if (heroTitle) heroTitle.innerHTML = slide.title;
+    if (heroSubtitle) heroSubtitle.innerHTML = slide.subtitle;
+}
+
+// Auto cycle Hero Slideshow
+setInterval(() => {
+    changeHeroSlide(1);
+}, 5000);
+
+
+// --- Video Modal Logic ---
+function openVideo(url) {
+    const modal = document.getElementById('videoModal');
+    const iframe = document.getElementById('videoIframe');
+    if (modal && iframe) {
+        iframe.src = url;
+        modal.style.display = 'flex';
+    }
+}
+
+function closeVideo() {
+    const modal = document.getElementById('videoModal');
+    const iframe = document.getElementById('videoIframe');
+    if (modal && iframe) {
+        iframe.src = '';
+        modal.style.display = 'none';
+    }
+}
+
+
+// --- Form Submission Handler ---
+function handleFormSubmit(e) {
+    e.preventDefault();
+    alert('Thank you for reaching out to Abhinav Immigration! Our specialist team will contact you shortly.');
+    e.target.reset();
+}
+
+// Initialize components when DOM is ready
+document.addEventListener('DOMContentLoaded', () => {
+    initVideoSlideshow();
+});
