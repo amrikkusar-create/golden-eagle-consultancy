@@ -2930,3 +2930,207 @@ header .header-actions .phone-circle:hover {
     border-color: #edb96f !important;
     color: #4a2a0b !important;
 }
+
+
+/* Insights Hub: polished editorial layout */
+.insights-section {
+    max-width: 1440px;
+    padding: 88px clamp(22px, 4.5vw, 68px) 92px;
+    background: linear-gradient(180deg, #f7f9fc 0%, #ffffff 100%);
+}
+.insights-header {
+    max-width: 1320px;
+    margin: 0 auto 34px;
+    text-align: left;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    grid-template-areas: "eyebrow action" "heading action";
+    align-items: end;
+    column-gap: 24px;
+    row-gap: 10px;
+}
+.insights-subtitle {
+    grid-area: eyebrow;
+    margin: 0;
+    color: #a36c0b;
+    font-family: inherit;
+    font-style: normal;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2.2px;
+    text-transform: uppercase;
+}
+.insights-title {
+    grid-area: heading;
+    max-width: 720px;
+    margin: 0;
+    color: #102a43;
+    font-size: clamp(28px, 3.1vw, 40px);
+    line-height: 1.16;
+    font-weight: 650;
+    letter-spacing: -1.1px;
+}
+.insights-header .btn-see-all {
+    grid-area: action;
+    position: static;
+    transform: none;
+    align-self: end;
+    border: 1px solid #e7c98f;
+    border-radius: 999px;
+    padding: 12px 23px;
+    background: #fff5e5;
+    color: #70480d;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: .7px;
+    box-shadow: 0 5px 14px rgba(16,42,67,.06);
+    transition: background .2s ease, transform .2s ease, box-shadow .2s ease;
+}
+.insights-header .btn-see-all:hover {
+    background: #f6dfb8;
+    color: #563609;
+    transform: translateY(-2px);
+    box-shadow: 0 9px 18px rgba(16,42,67,.10);
+}
+.insights-layout {
+    max-width: 1320px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: minmax(230px, .82fr) minmax(0, 2.18fr);
+    gap: 22px;
+    align-items: stretch;
+}
+.insights-hero-banner {
+    min-height: 365px;
+    border-radius: 22px;
+    background:
+        linear-gradient(155deg, rgba(7,27,46,.25), rgba(7,27,46,.88)),
+        url('https://images.unsplash.com/photo-1519074069444-1ba4eae1672a?q=80&w=1000&auto=format&fit=crop') center/cover no-repeat;
+    box-shadow: 0 16px 36px rgba(16,42,67,.16);
+    justify-content: flex-start;
+    align-items: flex-end;
+    padding: 28px;
+}
+.insights-hero-banner::after {
+    content: "Explore destinations, visa pathways and practical guidance for your next move.";
+    display: block;
+    max-width: 270px;
+    color: rgba(255,255,255,.92);
+    font-size: 15px;
+    line-height: 1.65;
+    font-weight: 500;
+    position: relative;
+    z-index: 2;
+}
+.insights-hero-banner .plane-illustration { display: none; }
+.blogs-cards-wrapper {
+    min-width: 0;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+    overflow-x: auto;
+    padding: 2px 2px 12px;
+    align-items: stretch;
+}
+.blog-card {
+    min-width: 0;
+    flex: initial;
+    border: 1px solid #e6ebf1;
+    border-radius: 20px;
+    box-shadow: 0 8px 24px rgba(16,42,67,.065);
+    transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease;
+}
+.blog-card:hover {
+    transform: translateY(-5px);
+    border-color: #e5c58b;
+    box-shadow: 0 16px 32px rgba(16,42,67,.12);
+}
+.blog-card-image {
+    height: 176px;
+    width: 100%;
+    object-fit: cover;
+}
+.blog-card-body {
+    min-height: 154px;
+    padding: 19px 18px 22px;
+    gap: 12px;
+}
+.blog-date {
+    color: #9a6a17;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: .9px;
+}
+.blog-card-title {
+    color: #102a43;
+    font-size: 15px;
+    line-height: 1.5;
+    font-weight: 700;
+}
+.insights-layout .carousel-nav-right {
+    right: -12px;
+    top: auto;
+    bottom: -24px;
+    transform: none;
+    gap: 9px;
+}
+.insights-layout .carousel-circle-btn {
+    width: 38px;
+    height: 38px;
+    border: 1px solid #e2e8ef;
+    background: #fff;
+    color: #102a43;
+    box-shadow: 0 5px 14px rgba(16,42,67,.09);
+    transition: background .2s ease, color .2s ease, transform .2s ease;
+}
+.insights-layout .carousel-circle-btn:hover {
+    background: #102a43;
+    color: #fff;
+    transform: translateY(-2px);
+}
+@media (max-width: 900px) {
+    .insights-layout { grid-template-columns: minmax(190px, .7fr) minmax(0, 1.8fr); gap: 16px; }
+    .blogs-cards-wrapper { grid-template-columns: repeat(3, minmax(235px, 1fr)); }
+    .insights-hero-banner { padding: 20px; }
+}
+@media (max-width: 767px) {
+    .insights-section { padding: 54px 18px 68px; }
+    .insights-header {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+        margin-bottom: 22px;
+        padding: 0;
+        text-align: left;
+    }
+    .insights-subtitle { font-size: 10px; letter-spacing: 1.8px; }
+    .insights-title { font-size: clamp(25px, 7vw, 32px); line-height: 1.2; letter-spacing: -.6px; }
+    .insights-header .btn-see-all { align-self: flex-start; margin-top: 5px; padding: 10px 19px; }
+    .insights-layout { display: flex; flex-direction: column; gap: 16px; }
+    .insights-hero-banner {
+        min-height: 178px;
+        flex: none;
+        border-radius: 18px;
+        padding: 20px;
+        background-position: center 44%;
+    }
+    .insights-hero-banner::after { max-width: 300px; font-size: 13px; }
+    .blogs-cards-wrapper {
+        display: flex;
+        gap: 14px;
+        margin: 0 -2px;
+        padding: 2px 2px 14px;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+    }
+    .blog-card {
+        flex: 0 0 min(82vw, 310px);
+        border-radius: 17px;
+        scroll-snap-align: start;
+    }
+    .blog-card-image { height: 165px; }
+    .blog-card-body { min-height: 142px; padding: 17px 17px 20px; }
+    .blog-card-title { font-size: 14px; }
+    .insights-layout .carousel-nav-right { right: 2px; bottom: -46px; }
+}
