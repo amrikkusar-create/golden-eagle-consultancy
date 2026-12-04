@@ -109,11 +109,11 @@ function playActiveVideo() {
     openVideo(videoData[currentVideoIndex].embedUrl);
 }
 
-// Auto Cycle Video Testimonials every 6 seconds
+// Auto Cycle Video Testimonials every 2 seconds
 setInterval(() => {
     currentVideoIndex = (currentVideoIndex + 1) % videoData.length;
     updateVideoMainCard();
-}, 6000);
+}, 2000);
 
 
 // --- Flags Slideshow Logic ---
