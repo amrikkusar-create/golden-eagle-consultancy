@@ -13,46 +13,11 @@ function scrollToTop() {
 // --- Video Customer Speak Slideshow Logic ---
 const videoData = [
     {
-        bg: "https://img.youtube.com/vi/HXj9QYabiCo/hqdefault.jpg",
+        bg: "https://img.youtube.com/vi/QCLgsp6zcmo/hqdefault.jpg",
         caption: "Golden Eagle Consultancy — Client Testimonial",
         desc1: "Watch a client testimonial about their experience with Golden Eagle Consultancy.",
         desc2: "Select the video to watch the full testimonial.",
-        embedUrl: "https://www.youtube.com/embed/HXj9QYabiCo?autoplay=1"
-    },
-    {
-        bg: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=1000",
-        caption: "And I would sincerely want",
-        desc1: "At Abhinav Immigration, success isn't measured by numbers alone — it's reflected in the confidence, relief, and happiness of our clients.",
-        desc2: "Their journeys speak of our <strong>integrity</strong>, <strong>credibility</strong>, and <strong>commitment</strong>.",
-        embedUrl: "https://www.youtube.com/embed/dQw4w9WgXcQ"
-    },
-    {
-        bg: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=1000",
-        caption: "A seamless Canada PR Journey",
-        desc1: "Getting my PR visa was completely effortless with Abhinav. The guidance from their team was top-notch throughout.",
-        desc2: "Highly recommended for anyone aiming for <strong>Canada Migration</strong>.",
-        embedUrl: "https://www.youtube.com/embed/dQw4w9WgXcQ"
-    },
-    {
-        bg: "https://images.unsplash.com/photo-1511895426328-dc8714191300?q=80&w=1000",
-        caption: "Australian PR Approved in Record Time",
-        desc1: "From skill assessment to visa grant, Abhinav provided transparent advice and step-by-step documentation help.",
-        desc2: "Grateful for their <strong>professionalism</strong> and <strong>prompt support</strong>.",
-        embedUrl: "https://www.youtube.com/embed/dQw4w9WgXcQ"
-    },
-    {
-        bg: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=1000",
-        caption: "Greece Golden Visa Success Story",
-        desc1: "Investing overseas can be scary, but Abhinav made the Golden Visa process straightforward and secure.",
-        desc2: "Truly a trusted partner for <strong>Business Investors</strong>.",
-        embedUrl: "https://www.youtube.com/embed/dQw4w9WgXcQ"
-    },
-    {
-        bg: "https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?q=80&w=1000",
-        caption: "UK Work Visa Guidance Excellence",
-        desc1: "Their expertise in employment pathways made my UK transition smooth and worry-free.",
-        desc2: "Thank you for making my dream a <strong>living reality</strong>.",
-        embedUrl: "https://www.youtube.com/embed/dQw4w9WgXcQ"
+        embedUrl: "https://www.youtube.com/embed/QCLgsp6zcmo?autoplay=1"
     }
 ];
 
