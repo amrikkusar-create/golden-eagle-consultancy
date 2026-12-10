@@ -878,6 +878,12 @@ nav a:hover {
     max-width: 1200px;
     margin: 0 auto;
     text-align: center;
+    background-image: linear-gradient(rgba(255, 255, 255, 0.42), rgba(255, 255, 255, 0.58)),
+        url("https://marketplace.canva.com/nkeis/MAEyxvnkeis/1/tl/canva-white-gradient-studio-room-background-MAEyxvnkeis.jpg");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: scroll;
 }
 
 .reviews-title {
