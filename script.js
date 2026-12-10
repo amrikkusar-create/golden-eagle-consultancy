@@ -295,7 +295,7 @@ function closeVideo() {
 // --- Form Submission Handler ---
 function handleFormSubmit(e) {
     e.preventDefault();
-    alert('Thank you for reaching out to Abhinav Immigration! Our specialist team will contact you shortly.');
+    alert('Thank you for reaching out to Golden Eagle Consultancy! Our specialist team will contact you shortly.');
     e.target.reset();
 }
 
