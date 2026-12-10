@@ -530,6 +530,15 @@ nav a:hover {
 .nav-arrow.left { left: -16px; }
 .nav-arrow.right { right: -16px; }
 
+/* Use the supplied visa/passport image for the Insights Hub feature banner */
+.insights-hero-banner {
+    background-image: linear-gradient(rgba(9, 20, 39, .38), rgba(9, 20, 39, .56)),
+        url('/assets/us-visa-passport-map.webp') !important;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
 /* --- Section 4: Insights Hub --- */
 .insights-section {
     padding: 60px 40px;
