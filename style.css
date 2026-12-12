@@ -3667,3 +3667,31 @@ footer.site-footer .footer-links-list a {
         background-size: cover !important;
     }
 }
+
+
+/* Header logo image replacement — preserve the existing compact logo footprint */
+.logo-container {
+    display: flex;
+    align-items: center;
+    flex: 0 0 auto;
+}
+.header-logo-image {
+    display: block;
+    width: 220px;
+    height: 58px;
+    max-width: 100%;
+    object-fit: contain;
+    object-position: left center;
+}
+@media (max-width: 767px) {
+    .header-logo-image {
+        width: 155px;
+        height: 46px;
+    }
+}
+@media (max-width: 380px) {
+    .header-logo-image {
+        width: 138px;
+        height: 42px;
+    }
+}
