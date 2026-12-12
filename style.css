@@ -3463,13 +3463,23 @@ footer.site-footer .footer-links-list a {
     header .header-actions .mobile-nav-menu > nav > .services-nav-dropdown { width:100%; }
     header .header-actions .mobile-nav-menu > nav > .services-nav-dropdown > summary { cursor:pointer; list-style:none; }
     header .header-actions .mobile-nav-menu > nav > .services-nav-dropdown > summary::-webkit-details-marker { display:none; }
-    header .header-actions .mobile-nav-menu .services-nav-menu,
-    header .header-actions .mobile-nav-menu .services-nav-submenu,
-    header .header-actions .mobile-nav-menu .services-nav-work-submenu,
-    header .header-actions .mobile-nav-menu .services-nav-study-submenu {
+    header .header-actions .mobile-nav-menu .services-nav-menu {
         position:static; display:block; min-width:0; max-height:none; padding:0 0 4px 12px; border:0; border-radius:0;
         background:#f8fafc; box-shadow:none;
     }
+    header .header-actions .mobile-nav-menu .services-nav-submenu,
+    header .header-actions .mobile-nav-menu .services-nav-work-submenu,
+    header .header-actions .mobile-nav-menu .services-nav-study-submenu {
+        position:static; display:none; min-width:0; max-height:none; padding:0 0 4px 12px; border:0; border-radius:0;
+        background:#f8fafc; box-shadow:none;
+    }
+    header .header-actions .mobile-nav-menu .services-nav-menu > a.is-expanded + .services-nav-submenu,
+    header .header-actions .mobile-nav-menu .services-nav-menu > a.is-expanded + .services-nav-work-submenu,
+    header .header-actions .mobile-nav-menu .services-nav-menu > a.is-expanded + .services-nav-study-submenu {
+        display:block;
+    }
+    header .header-actions .mobile-nav-menu .services-nav-menu > a i { transition:transform .2s ease; }
+    header .header-actions .mobile-nav-menu .services-nav-menu > a.is-expanded i { transform:rotate(90deg); }
     header .header-actions .mobile-nav-menu .services-nav-menu > a,
     header .header-actions .mobile-nav-menu .services-nav-submenu a,
     header .header-actions .mobile-nav-menu .services-nav-work-submenu a,

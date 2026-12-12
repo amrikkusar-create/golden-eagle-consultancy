@@ -304,3 +304,24 @@ document.addEventListener('DOMContentLoaded', () => {
     initVideoSlideshow();
     initReviewsCarousel();
 });
+
+
+// Mobile Services categories: reveal country options only after a category is selected.
+document.addEventListener('DOMContentLoaded', () => {
+    document.querySelectorAll('.mobile-nav-menu .services-nav-menu > a').forEach((trigger) => {
+        const submenu = trigger.nextElementSibling;
+        if (!submenu || !submenu.classList.contains('services-nav-submenu') &&
+            !submenu.classList.contains('services-nav-work-submenu') &&
+            !submenu.classList.contains('services-nav-study-submenu')) return;
+
+        trigger.addEventListener('click', (event) => {
+            if (window.matchMedia('(max-width: 767px)').matches) {
+                event.preventDefault();
+                const willExpand = !trigger.classList.contains('is-expanded');
+                trigger.classList.toggle('is-expanded', willExpand);
+                trigger.setAttribute('aria-expanded', String(willExpand));
+            }
+        });
+        trigger.setAttribute('aria-expanded', 'false');
+    });
+});
