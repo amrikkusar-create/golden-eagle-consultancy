@@ -3695,3 +3695,16 @@ footer.site-footer .footer-links-list a {
         height: 42px;
     }
 }
+
+
+/* Desktop hero background replacement — mobile artwork remains unchanged. */
+@media (min-width: 768px) {
+    #hero-bg.hero {
+        background-image:
+            linear-gradient(rgba(7, 27, 46, .34), rgba(7, 27, 46, .34)),
+            url("https://res.cloudinary.com/s3twu1xw/image/upload/f_auto,q_auto/Golden_Eagle_Immigration_Services_Banner") !important;
+        background-position: center center !important;
+        background-size: cover !important;
+        background-repeat: no-repeat !important;
+    }
+}
