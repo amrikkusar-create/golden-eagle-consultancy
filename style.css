@@ -1493,12 +1493,12 @@ footer.site-footer {
     .testimonial-desc { font-size: 14px; }
     .thumbnails-row {
         justify-content: flex-start;
-        gap: 10px;
+        gap: 14px;
         margin: 0 -18px 24px;
-        padding: 0 18px 10px;
+        padding: 0 28px 10px;
         scroll-snap-type: x mandatory;
     }
-    .thumb-card { width: 138px; height: 82px; scroll-snap-align: start; }
+    .thumb-card { width: 138px; min-width: 138px; height: 82px; scroll-snap-align: start; flex: 0 0 138px; }
     .bottom-tagline { font-size: 12px; line-height: 1.6; }
 
     .services-section { padding: 42px 16px; }
