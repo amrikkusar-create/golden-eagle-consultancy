@@ -3732,3 +3732,14 @@ footer.site-footer .footer-links-list a {
         background-color: #071b2e;
     }
 }
+
+
+/* Customer reviews section background image with a soft overlay for readability */
+.reviews-section {
+    background-image:
+        linear-gradient(rgba(255, 255, 255, .78), rgba(255, 255, 255, .84)),
+        url('https://img.magnific.com/free-photo/5-star-customer-review_23-2151952994.jpg?semt=ais_hybrid&w=740&q=80') !important;
+    background-size: cover !important;
+    background-position: center center !important;
+    background-repeat: no-repeat !important;
+}
