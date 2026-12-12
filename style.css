@@ -3512,3 +3512,10 @@ header .header-actions nav .services-nav-dropdown[open] > summary {
     .hero h1 { font-size: 25px; }
     .review-card { padding-left: 16px; padding-right: 16px; }
 }
+
+
+/* Keep Home and About Us navigation labels regular weight */
+header nav#primary-navigation > a:nth-of-type(1),
+header nav#primary-navigation > a:nth-of-type(2) {
+    font-weight: 400 !important;
+}
