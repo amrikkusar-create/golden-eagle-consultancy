@@ -1,28 +1,3 @@
-// --- Responsive mobile navigation ---
-function toggleMobileNav() {
-    const header = document.querySelector('header');
-    const toggle = document.querySelector('.mobile-menu-toggle');
-    if (!header || !toggle) return;
-    const isOpen = header.classList.toggle('mobile-nav-open');
-    toggle.setAttribute('aria-expanded', String(isOpen));
-    toggle.setAttribute('aria-label', isOpen ? 'Close navigation menu' : 'Open navigation menu');
-    const icon = toggle.querySelector('i');
-    if (icon) icon.className = isOpen ? 'fa-solid fa-xmark' : 'fa-solid fa-bars';
-}
-
-document.addEventListener('click', (event) => {
-    const header = document.querySelector('header');
-    if (!header || !header.classList.contains('mobile-nav-open') || header.contains(event.target)) return;
-    header.classList.remove('mobile-nav-open');
-    const toggle = header.querySelector('.mobile-menu-toggle');
-    if (toggle) {
-        toggle.setAttribute('aria-expanded', 'false');
-        toggle.setAttribute('aria-label', 'Open navigation menu');
-        const icon = toggle.querySelector('i');
-        if (icon) icon.className = 'fa-solid fa-bars';
-    }
-});
-
 // --- Smooth Navigation ---
 function scrollToEnquiry() {
     const enquirySection = document.getElementById('enquiry');
