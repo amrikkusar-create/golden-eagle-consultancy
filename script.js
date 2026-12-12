@@ -237,40 +237,10 @@ function scrollGridToDot(gridId, index) {
 }
 
 
-// --- Hero Banner Carousel Logic ---
-const heroSlides = [
-    {
-        title: "Crafting Immigration<br>Journeys Since 1994",
-        subtitle: "Powered By Experience",
-        bg: "linear-gradient(rgba(15, 23, 42, 0.65), rgba(15, 23, 42, 0.65)), url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=2070&auto=format&fit=crop')"
-    },
-    {
-        title: "EXPERTLY NAVIGATED<br>SEAMLESSLY DELIVERED",
-        subtitle: "YOUR IMMIGRATION PARTNER SINCE 1994",
-        bg: "linear-gradient(rgba(15, 23, 42, 0.58), rgba(15, 23, 42, 0.58)), url('https://www.shutterstock.com/image-photo/usa-visa-green-card-us-260nw-2456675655.jpg')"
-    }
-];
-
-let currentHeroSlide = 0;
-
-function changeHeroSlide(direction) {
-    currentHeroSlide = (currentHeroSlide + direction + heroSlides.length) % heroSlides.length;
-    const slide = heroSlides[currentHeroSlide];
-    
-    const heroBg = document.getElementById('hero-bg');
-    const heroTitle = document.getElementById('hero-title');
-    const heroSubtitle = document.getElementById('hero-subtitle');
-
-    if (heroBg) heroBg.style.backgroundImage = slide.bg;
-    if (heroTitle) heroTitle.innerHTML = slide.title;
-    if (heroSubtitle) heroSubtitle.innerHTML = slide.subtitle;
+// --- Hero Banner: static supplied poster (carousel disabled) ---
+function changeHeroSlide() {
+    // The homepage hero now uses the supplied static poster image.
 }
-
-// Auto cycle Hero Slideshow
-setInterval(() => {
-    changeHeroSlide(1);
-}, 5000);
-
 
 // --- Video Modal Logic ---
 function openVideo(url) {
