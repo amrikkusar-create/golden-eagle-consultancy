@@ -3426,3 +3426,13 @@ header .header-actions nav .services-nav-work-submenu a,
 header .header-actions nav .services-nav-study-submenu a {
     font-weight: 400 !important;
 }
+
+/* Footer typography: bold section headings, regular-weight link options */
+footer.site-footer .footer-col h3,
+footer.site-footer .footer-col .footer-section-title,
+footer.site-footer .footer-col .footer-contact-title {
+    font-weight: 700 !important;
+}
+footer.site-footer .footer-links-list a {
+    font-weight: 400 !important;
+}
