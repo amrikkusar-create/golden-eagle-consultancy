@@ -3436,3 +3436,49 @@ footer.site-footer .footer-col .footer-contact-title {
 footer.site-footer .footer-links-list a {
     font-weight: 400 !important;
 }
+
+/* Mobile navigation: place Home, About Us and Services inside one MENU dropdown */
+@media (max-width: 767px) {
+    header .header-actions { display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:10px; width:100%; margin:0; }
+    header .header-actions .mobile-nav-menu { position:relative; width:100%; order:2; z-index:10010; }
+    header .header-actions .mobile-nav-menu > summary {
+        display:flex; align-items:center; justify-content:center; gap:10px; width:fit-content; min-width:128px; min-height:44px;
+        margin:0 auto; padding:10px 22px; border:1px solid #d6ad62; border-radius:8px; background:#102a43; color:#fff;
+        font-size:13px; font-weight:600; letter-spacing:1.2px; cursor:pointer; list-style:none; box-shadow:0 4px 12px rgba(16,42,67,.16);
+    }
+    header .header-actions .mobile-nav-menu > summary::-webkit-details-marker { display:none; }
+    .mobile-menu-icon { display:inline-flex; flex-direction:column; gap:4px; width:17px; }
+    .mobile-menu-icon i { display:block; width:17px; height:2px; border-radius:2px; background:currentColor; }
+    header .header-actions .mobile-nav-menu > nav {
+        display:none; position:absolute; top:calc(100% + 8px); left:0; right:0; flex-direction:column; align-items:stretch; gap:0;
+        width:min(100%, 360px); max-height:min(68vh, 520px); margin:0 auto; padding:8px; overflow-y:auto;
+        border:1px solid #e5d3b2; border-radius:12px; background:#fff; box-shadow:0 14px 32px rgba(16,42,67,.2);
+    }
+    header .header-actions .mobile-nav-menu[open] > nav { display:flex; }
+    header .header-actions .mobile-nav-menu > nav > a,
+    header .header-actions .mobile-nav-menu > nav > .services-nav-dropdown > summary {
+        display:flex; align-items:center; justify-content:space-between; width:100%; min-height:46px; padding:12px 14px;
+        border-bottom:1px solid #edf0f3; color:#102a43; font-size:14px; font-weight:400 !important; text-align:left; text-decoration:none;
+    }
+    header .header-actions .mobile-nav-menu > nav > .services-nav-dropdown { width:100%; }
+    header .header-actions .mobile-nav-menu > nav > .services-nav-dropdown > summary { cursor:pointer; list-style:none; }
+    header .header-actions .mobile-nav-menu > nav > .services-nav-dropdown > summary::-webkit-details-marker { display:none; }
+    header .header-actions .mobile-nav-menu .services-nav-menu,
+    header .header-actions .mobile-nav-menu .services-nav-submenu,
+    header .header-actions .mobile-nav-menu .services-nav-work-submenu,
+    header .header-actions .mobile-nav-menu .services-nav-study-submenu {
+        position:static; display:block; min-width:0; max-height:none; padding:0 0 4px 12px; border:0; border-radius:0;
+        background:#f8fafc; box-shadow:none;
+    }
+    header .header-actions .mobile-nav-menu .services-nav-menu > a,
+    header .header-actions .mobile-nav-menu .services-nav-submenu a,
+    header .header-actions .mobile-nav-menu .services-nav-work-submenu a,
+    header .header-actions .mobile-nav-menu .services-nav-study-submenu a {
+        display:flex; align-items:center; min-height:40px; padding:9px 12px; color:#334e68; font-size:13px;
+        font-weight:400 !important; white-space:normal;
+    }
+}
+@media (min-width: 768px) {
+    header .header-actions .mobile-nav-menu > summary { display:none; }
+    header .header-actions .mobile-nav-menu > nav { display:flex !important; }
+}
