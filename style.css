@@ -3416,3 +3416,13 @@ header .header-actions nav .services-nav-dropdown[open] {
 header .header-actions nav > a:nth-of-type(-n+2) {
     font-weight: 400 !important;
 }
+
+/* Use one simple, regular font weight throughout the header navigation and Services menus */
+header .header-actions nav > a,
+header .header-actions nav .services-nav-dropdown > summary,
+header .header-actions nav .services-nav-menu a,
+header .header-actions nav .services-nav-submenu a,
+header .header-actions nav .services-nav-work-submenu a,
+header .header-actions nav .services-nav-study-submenu a {
+    font-weight: 400 !important;
+}
