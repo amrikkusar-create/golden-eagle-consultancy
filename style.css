@@ -3482,29 +3482,3 @@ footer.site-footer .footer-links-list a {
     header .header-actions .mobile-nav-menu > summary { display:none; }
     header .header-actions .mobile-nav-menu > nav { display:flex !important; }
 }
-
-/* Simplify the mobile MENU control and align it beside the logo */
-@media (max-width: 767px) {
-    header {
-        display:flex;
-        flex-wrap:nowrap;
-        align-items:center;
-        justify-content:space-between;
-        gap:10px;
-        padding:10px 14px;
-    }
-    header .logo-container { flex:1 1 auto; min-width:0; }
-    header .logo-text { font-size:clamp(22px, 6vw, 31px); line-height:1.05; }
-    header .header-actions {
-        flex:0 0 auto; width:auto; max-width:none; margin-left:auto; overflow:visible;
-    }
-    header .header-actions .mobile-nav-menu { width:auto; order:0; }
-    header .header-actions .mobile-nav-menu > summary {
-        min-width:0; min-height:36px; margin:0; padding:7px 4px 7px 10px; gap:7px;
-        border:0; border-radius:0; background:transparent; color:#102a43; box-shadow:none;
-        font-size:12px; font-weight:500; letter-spacing:.5px;
-    }
-    .mobile-menu-icon { width:15px; gap:3px; }
-    .mobile-menu-icon i { width:15px; height:1.5px; }
-    header .header-actions .mobile-nav-menu > nav { left:auto; right:0; width:min(88vw, 320px); }
-}
