@@ -3655,3 +3655,15 @@ footer.site-footer .footer-links-list a {
         background-position: center center !important;
     }
 }
+
+
+/* Use the dedicated portrait artwork for the hero on mobile only. */
+@media (max-width: 767px) {
+    #hero-bg.hero {
+        background-image:
+            linear-gradient(rgba(7, 27, 46, .24), rgba(7, 27, 46, .24)),
+            url("https://res.cloudinary.com/s3twu1xw/image/upload/f_auto,q_auto/WhatsApp_Image_2026-12-12_at_8.13.45_PM") !important;
+        background-position: center center !important;
+        background-size: cover !important;
+    }
+}
