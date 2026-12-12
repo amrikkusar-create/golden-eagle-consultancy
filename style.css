@@ -3463,7 +3463,15 @@ footer.site-footer .footer-links-list a {
     header .header-actions .mobile-nav-menu > nav > .services-nav-dropdown { width:100%; }
     header .header-actions .mobile-nav-menu > nav > .services-nav-dropdown > summary { cursor:pointer; list-style:none; }
     header .header-actions .mobile-nav-menu > nav > .services-nav-dropdown > summary::-webkit-details-marker { display:none; }
-    header .header-actions .mobile-nav-menu .services-nav-menu,
+    /* Keep Services categories hidden until the Services row is selected. */
+    header .header-actions .mobile-nav-menu .services-nav-menu {
+        display:none;
+        position:static; min-width:0; max-height:none; padding:0 0 4px 12px; border:0; border-radius:0;
+        background:#f8fafc; box-shadow:none;
+    }
+    header .header-actions .mobile-nav-menu .services-nav-dropdown[open] > .services-nav-menu {
+        display:block;
+    }
     header .header-actions .mobile-nav-menu .services-nav-submenu,
     header .header-actions .mobile-nav-menu .services-nav-work-submenu,
     header .header-actions .mobile-nav-menu .services-nav-study-submenu {
