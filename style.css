@@ -3623,3 +3623,35 @@ footer.site-footer .footer-links-list a {
         z-index: 20000 !important;
     }
 }
+
+
+/* Use the supplied Golden Eagle artwork as the hero background,
+   while keeping the website's editable heading, subtitle and CTA visible. */
+#hero-bg.hero {
+    background:
+        linear-gradient(rgba(7, 27, 46, .34), rgba(7, 27, 46, .34)),
+        url("https://res.cloudinary.com/s3twu1xw/image/upload/f_auto,q_auto/WhatsApp_Image_2026-12-12_at_7.58.15_PM")
+        center center / cover no-repeat !important;
+    height: min(760px, calc(100vh - 82px));
+    min-height: 560px;
+    aspect-ratio: auto;
+}
+#hero-bg.hero::before {
+    background: linear-gradient(115deg, rgba(7,27,46,.40), rgba(7,27,46,.12) 55%, rgba(7,27,46,.36));
+}
+#hero-bg.hero > .side-bar,
+#hero-bg.hero > #hero-title,
+#hero-bg.hero > #hero-subtitle,
+#hero-bg.hero > .btn-consultation {
+    display: initial;
+}
+#hero-bg.hero > .side-bar { display: block; }
+#hero-bg.hero > .btn-consultation { display: inline-block; }
+#hero-bg.hero > .carousel-btn { display: none !important; }
+@media (max-width: 767px) {
+    #hero-bg.hero {
+        height: 70svh;
+        min-height: 470px;
+        background-position: center center !important;
+    }
+}
