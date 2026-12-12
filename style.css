@@ -3411,3 +3411,8 @@ header .header-actions nav .services-nav-dropdown[open] {
         right: 100%;
     }
 }
+
+/* Keep Home and About Us navigation links regular-weight at every viewport */
+header .header-actions nav > a:nth-of-type(-n+2) {
+    font-weight: 400 !important;
+}
