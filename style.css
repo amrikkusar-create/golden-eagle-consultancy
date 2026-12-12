@@ -3623,19 +3623,3 @@ footer.site-footer .footer-links-list a {
         z-index: 20000 !important;
     }
 }
-
-
-/* Golden Eagle supplied homepage poster */
-#hero-bg.hero {
-    height: auto !important;
-    min-height: 0 !important;
-    max-height: none !important;
-    aspect-ratio: 1170 / 780;
-    width: 100%;
-    padding: 0 !important;
-    background: #07509a url("https://res.cloudinary.com/s3twu1xw/image/upload/f_auto,q_auto/WhatsApp_Image_2026-12-12_at_7.58.15_PM") center center / 100% 100% no-repeat !important;
-}
-#hero-bg.hero::before,
-#hero-bg.hero > * {
-    display: none !important;
-}
