@@ -3484,9 +3484,92 @@ footer.site-footer .footer-links-list a {
 }
 
 
-/* Show Home, About Us and Services navigation only on tablet and desktop */
+
+/* Responsive primary navigation: inline links on tablet/PC, compact MENU beside logo on phones */
 @media (max-width: 767px) {
-    header .header-actions .mobile-nav-menu {
-        display: none !important;
+    header {
+        display: flex;
+        flex-wrap: nowrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        padding: 9px 12px;
     }
+    header .logo-container {
+        flex: 1 1 auto;
+        min-width: 0;
+    }
+    header .logo-text {
+        font-size: clamp(22px, 6vw, 30px);
+        white-space: nowrap;
+    }
+    header .header-actions {
+        display: flex;
+        flex: 0 0 auto;
+        align-items: center;
+        justify-content: flex-end;
+        width: auto;
+        max-width: none;
+        margin: 0;
+        gap: 8px;
+        overflow: visible;
+    }
+    header .header-actions .mobile-nav-menu {
+        display: block !important;
+        position: relative;
+        width: auto;
+        flex: 0 0 auto;
+        order: 0;
+        z-index: 10010;
+    }
+    header .header-actions .mobile-nav-menu > summary {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 7px;
+        width: auto;
+        min-width: 0;
+        min-height: 38px;
+        margin: 0;
+        padding: 7px 9px;
+        border: 0;
+        border-radius: 5px;
+        background: transparent;
+        color: #102a43;
+        box-shadow: none;
+        font-size: 12px;
+        font-weight: 600;
+        letter-spacing: .6px;
+        cursor: pointer;
+        list-style: none;
+        white-space: nowrap;
+    }
+    header .header-actions .mobile-nav-menu > summary::-webkit-details-marker { display: none; }
+    .mobile-menu-icon { width: 16px; gap: 4px; }
+    .mobile-menu-icon i { width: 16px; height: 2px; }
+    header .header-actions .mobile-nav-menu > nav {
+        display: none;
+        position: absolute;
+        top: calc(100% + 7px);
+        right: 0;
+        left: auto;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        width: min(86vw, 320px);
+        max-height: min(70vh, 520px);
+        margin: 0;
+        padding: 8px;
+        overflow-y: auto;
+        border: 1px solid #e5d3b2;
+        border-radius: 10px;
+        background: #fff;
+        box-shadow: 0 12px 28px rgba(16,42,67,.18);
+    }
+    header .header-actions .mobile-nav-menu[open] > nav { display: flex; }
+}
+@media (min-width: 768px) {
+    header .header-actions .mobile-nav-menu { display: block; }
+    header .header-actions .mobile-nav-menu > summary { display: none; }
+    header .header-actions .mobile-nav-menu > nav { display: flex !important; }
 }
