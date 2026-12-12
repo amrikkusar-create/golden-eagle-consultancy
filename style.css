@@ -3194,3 +3194,83 @@ header .header-actions .phone-circle:hover {
         white-space: nowrap;
     }
 }
+
+
+/* Services navigation dropdown and country submenu */
+header .header-actions nav .services-nav-dropdown {
+    position: relative;
+}
+header .header-actions nav .services-nav-dropdown > summary {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: #333;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    white-space: nowrap;
+}
+header .header-actions nav .services-nav-dropdown > summary::-webkit-details-marker {
+    display: none;
+}
+header .header-actions nav .services-nav-dropdown > summary:hover,
+header .header-actions nav .services-nav-dropdown[open] > summary {
+    color: #f39c12;
+}
+.services-nav-menu,
+.services-nav-submenu {
+    position: absolute;
+    z-index: 1000;
+    min-width: 220px;
+    padding: 8px 0;
+    background: #fff;
+    border: 1px solid #e8e8e8;
+    border-radius: 8px;
+    box-shadow: 0 10px 28px rgba(0,0,0,.13);
+}
+.services-nav-menu {
+    top: calc(100% + 12px);
+    left: 0;
+}
+.services-nav-menu > a {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 14px;
+    color: #333;
+    font-size: 13px;
+    text-decoration: none;
+    white-space: nowrap;
+}
+.services-nav-menu > a:hover,
+.services-nav-submenu a:hover {
+    color: #b78324;
+    background: #fff8eb;
+}
+.services-nav-submenu {
+    display: none;
+    top: 0;
+    left: calc(100% - 2px);
+}
+.services-nav-menu > a:first-child:hover + .services-nav-submenu,
+.services-nav-submenu:hover {
+    display: block;
+}
+.services-nav-submenu a {
+    display: block;
+    padding: 10px 14px;
+    color: #333;
+    font-size: 13px;
+    text-decoration: none;
+    white-space: nowrap;
+}
+@media (max-width: 1099px) {
+    .services-nav-menu {
+        top: calc(100% + 8px);
+    }
+    .services-nav-submenu {
+        left: auto;
+        right: 100%;
+    }
+}
