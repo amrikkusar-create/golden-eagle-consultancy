@@ -3436,3 +3436,168 @@ footer.site-footer .footer-col .footer-contact-title {
 footer.site-footer .footer-links-list a {
     font-weight: 400 !important;
 }
+
+/* Mobile header refresh: clear brand hierarchy, high-contrast navigation and touch-friendly Services menu */
+@media (max-width: 767px) {
+    header {
+        position: sticky;
+        top: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 10px;
+        width: 100%;
+        min-height: 0;
+        padding: 12px 14px 11px;
+        background: rgba(255,255,255,.98) !important;
+        border-bottom: 1px solid rgba(196,154,58,.35);
+        box-shadow: 0 5px 18px rgba(16,42,67,.12);
+        backdrop-filter: blur(14px);
+    }
+
+    header::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        height: 3px;
+        background: linear-gradient(90deg, #9b6b16, #e5bd63, #9b6b16);
+    }
+
+    header .logo-container {
+        width: 100%;
+        flex: 0 0 auto;
+        text-align: center;
+        padding: 2px 0 0;
+    }
+
+    header .logo-est {
+        display: block;
+        margin: 0 0 2px;
+        font-size: 8px;
+        letter-spacing: 1.8px;
+        line-height: 1.2;
+    }
+
+    header .logo-text {
+        display: block;
+        font-size: clamp(25px, 7vw, 31px);
+        line-height: 1;
+        letter-spacing: -.8px;
+    }
+
+    header .logo-tagline {
+        display: block;
+        margin-top: 3px;
+        font-size: 9px;
+        letter-spacing: 1px;
+        line-height: 1.2;
+    }
+
+    header .header-actions {
+        display: block;
+        width: 100%;
+        margin: 0;
+    }
+
+    header .header-actions nav {
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+        width: 100%;
+        max-width: none;
+        gap: 4px;
+        padding: 4px;
+        border-radius: 12px;
+        background: #102a43;
+        box-shadow: 0 3px 9px rgba(16,42,67,.16);
+    }
+
+    header .header-actions nav > a,
+    header .header-actions nav .services-nav-dropdown > summary {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 39px;
+        padding: 8px 10px;
+        border-radius: 8px;
+        color: #fff !important;
+        font-size: 13px;
+        font-weight: 400 !important;
+        line-height: 1.2;
+        white-space: nowrap;
+        text-decoration: none;
+    }
+
+    header .header-actions nav > a:hover,
+    header .header-actions nav .services-nav-dropdown > summary:hover,
+    header .header-actions nav .services-nav-dropdown[open] > summary {
+        color: #f3d38a !important;
+        background: rgba(255,255,255,.1);
+    }
+
+    header .header-actions nav .services-nav-dropdown {
+        position: relative;
+        flex: 0 0 auto;
+    }
+
+    header .header-actions nav .services-nav-dropdown > summary {
+        gap: 6px;
+        cursor: pointer;
+    }
+
+    .services-nav-menu {
+        position: absolute;
+        top: calc(100% + 9px);
+        left: 50%;
+        right: auto;
+        transform: translateX(-50%);
+        width: min(92vw, 360px);
+        min-width: 0;
+        max-height: min(68vh, 520px);
+        overflow-y: auto;
+        padding: 8px;
+        border: 1px solid #ead9b5;
+        border-radius: 13px;
+        background: #fff;
+        box-shadow: 0 14px 34px rgba(16,42,67,.2);
+    }
+
+    .services-nav-menu > a {
+        min-height: 40px;
+        padding: 10px 12px;
+        border-radius: 7px;
+        color: #24384a;
+        font-size: 13px;
+        font-weight: 400 !important;
+        white-space: normal;
+    }
+
+    .services-nav-submenu,
+    .services-nav-work-submenu,
+    .services-nav-study-submenu {
+        display: block;
+        position: static;
+        min-width: 0;
+        margin: 0 0 7px 8px;
+        padding: 2px 0 5px 9px;
+        border: 0;
+        border-left: 2px solid #e5bd63;
+        border-radius: 0;
+        background: #fbf8f1;
+        box-shadow: none;
+    }
+
+    .services-nav-submenu a,
+    .services-nav-work-submenu a,
+    .services-nav-study-submenu a {
+        display: block;
+        padding: 8px 10px;
+        color: #526273;
+        font-size: 12px;
+        font-weight: 400 !important;
+        line-height: 1.35;
+        white-space: normal;
+    }
+}
