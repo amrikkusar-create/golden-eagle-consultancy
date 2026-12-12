@@ -3721,3 +3721,14 @@ footer.site-footer .footer-links-list a {
         background-repeat: no-repeat;
     }
 }
+
+
+/* Desktop hero: fit the complete supplied banner without cropping */
+@media (min-width: 1101px) {
+    .hero {
+        background-size: contain !important;
+        background-position: center center !important;
+        background-repeat: no-repeat !important;
+        background-color: #071b2e;
+    }
+}
