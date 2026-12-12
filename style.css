@@ -3708,3 +3708,16 @@ footer.site-footer .footer-links-list a {
         background-repeat: no-repeat !important;
     }
 }
+
+
+/* Desktop-only hero background replacement; tablet and mobile remain unchanged */
+@media (min-width: 1101px) {
+    .hero {
+        background-image:
+            linear-gradient(rgba(7, 27, 46, .28), rgba(7, 27, 46, .28)),
+            url('https://res.cloudinary.com/s3twu1xw/image/upload/f_auto,q_auto/Golden_Eagle_Immigration_Services_Banner');
+        background-size: cover;
+        background-position: center 42%;
+        background-repeat: no-repeat;
+    }
+}
