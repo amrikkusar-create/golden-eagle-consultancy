@@ -3743,3 +3743,14 @@ footer.site-footer .footer-links-list a {
     background-position: center center !important;
     background-repeat: no-repeat !important;
 }
+
+
+/* Supplied background image for the Services We Offer section */
+.services-section {
+    background-image:
+        linear-gradient(rgba(255, 255, 255, .82), rgba(255, 255, 255, .86)),
+        url('https://res.cloudinary.com/s3twu1xw/image/upload/f_auto,q_auto/Screenshot_2026-12-12_212715') !important;
+    background-size: cover !important;
+    background-position: center center !important;
+    background-repeat: no-repeat !important;
+}
