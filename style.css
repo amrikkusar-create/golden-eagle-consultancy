@@ -3667,3 +3667,70 @@ footer.site-footer .footer-links-list a {
         background-size: cover !important;
     }
 }
+
+
+/* Stronger Golden Eagle brand lockup in the main header. */
+header .logo-container > div {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2px;
+    line-height: 1;
+}
+header .logo-est {
+    display: inline-flex;
+    align-items: center;
+    width: fit-content;
+    margin: 0 0 3px;
+    padding: 4px 9px;
+    border-radius: 3px;
+    background: #c49a3a;
+    color: #111111 !important;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+header .logo-text {
+    display: block;
+    color: #111111 !important;
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: clamp(29px, 2.45vw, 38px);
+    font-weight: 900;
+    line-height: .98;
+    letter-spacing: 1.4px;
+    text-transform: uppercase;
+    text-shadow: 0 1px 0 rgba(196,154,58,.16);
+}
+header .logo-text::after {
+    content: "";
+    display: block;
+    width: 46%;
+    height: 3px;
+    margin-top: 5px;
+    border-radius: 3px;
+    background: linear-gradient(90deg, #c49a3a, #ead49a);
+}
+header .logo-tagline {
+    display: block;
+    margin: 2px 0 0;
+    color: #9a7322 !important;
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2.1px;
+    line-height: 1.2;
+    text-transform: uppercase;
+}
+@media (min-width: 1100px) {
+    header .logo-est { font-size: 8px; padding: 3px 8px; }
+    header .logo-text { font-size: clamp(27px, 2.05vw, 33px); }
+    header .logo-tagline { font-size: 8px; letter-spacing: 1.65px; }
+}
+@media (max-width: 767px) {
+    header .logo-container { flex: 1 1 auto; min-width: 0; }
+    header .logo-est { font-size: 7px; padding: 3px 6px; letter-spacing: 1.5px; }
+    header .logo-text { font-size: clamp(22px, 5.8vw, 29px); letter-spacing: .8px; }
+    header .logo-text::after { height: 2px; margin-top: 4px; }
+    header .logo-tagline { font-size: clamp(7px, 1.8vw, 9px); letter-spacing: 1.1px; }
+}
