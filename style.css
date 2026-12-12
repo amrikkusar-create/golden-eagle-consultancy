@@ -3149,3 +3149,48 @@ header .header-actions .phone-circle:hover {
     .blog-card-title { font-size: 14px; }
     .insights-layout .carousel-nav-right { right: 2px; bottom: -46px; }
 }
+
+
+/* Place Home and About Us directly beside the country selector */
+@media (min-width: 1100px) {
+    header .header-actions {
+        display: flex;
+        align-items: center;
+        justify-content: flex-end;
+        flex: 0 0 auto;
+        gap: 14px;
+    }
+    header .header-actions nav {
+        display: flex;
+        align-items: center;
+        justify-content: flex-end;
+        flex: 0 0 auto;
+        width: auto;
+        gap: 18px;
+        min-width: 0;
+    }
+}
+
+@media (max-width: 1099px) {
+    header .header-actions {
+        display: flex;
+        align-items: center;
+        justify-content: flex-end;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-left: auto;
+    }
+    header .header-actions nav {
+        display: flex;
+        align-items: center;
+        justify-content: flex-end;
+        order: 0;
+        width: auto;
+        gap: 14px;
+        overflow: visible;
+        padding: 0;
+    }
+    header .header-actions nav a {
+        white-space: nowrap;
+    }
+}
