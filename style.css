@@ -3274,3 +3274,46 @@ header .header-actions nav .services-nav-dropdown[open] > summary {
         right: 100%;
     }
 }
+
+
+/* Work / Skilled Visa country submenu */
+.services-nav-menu > .work-visa-trigger:hover,
+.services-nav-work-submenu:hover {
+    color: #b78324;
+    background: #fff8eb;
+}
+.services-nav-work-submenu {
+    display: none;
+    position: absolute;
+    z-index: 1001;
+    top: 38px;
+    left: calc(100% - 2px);
+    min-width: 245px;
+    padding: 8px 0;
+    background: #fff;
+    border: 1px solid #e8e8e8;
+    border-radius: 8px;
+    box-shadow: 0 10px 28px rgba(0,0,0,.13);
+}
+.services-nav-menu > .work-visa-trigger:hover + .services-nav-work-submenu,
+.services-nav-work-submenu:hover {
+    display: block;
+}
+.services-nav-work-submenu a {
+    display: block;
+    padding: 10px 14px;
+    color: #333;
+    font-size: 13px;
+    text-decoration: none;
+    white-space: nowrap;
+}
+.services-nav-work-submenu a:hover {
+    color: #b78324;
+    background: #fff8eb;
+}
+@media (max-width: 1099px) {
+    .services-nav-work-submenu {
+        left: auto;
+        right: 100%;
+    }
+}
