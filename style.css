@@ -3482,11 +3482,3 @@ footer.site-footer .footer-links-list a {
     header .header-actions .mobile-nav-menu > summary { display:none; }
     header .header-actions .mobile-nav-menu > nav { display:flex !important; }
 }
-
-
-/* Show Home, About Us and Services navigation only on tablet and desktop */
-@media (max-width: 767px) {
-    header .header-actions .mobile-nav-menu {
-        display: none !important;
-    }
-}
