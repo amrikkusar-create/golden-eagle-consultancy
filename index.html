@@ -107,21 +107,11 @@
     </header>
 
     <!-- Section 1: Hero Banner -->
-    <section class="hero" id="hero-bg">
-        <div class="side-bar"></div>
-
-        <h1 id="hero-title">EXPERTLY NAVIGATED<br>SEAMLESSLY DELIVERED</h1>
-        
-        <div class="hero-badge" id="hero-subtitle">Powered By Experience</div>
-        
-        <button class="btn-consultation" onclick="scrollToEnquiry()">Free Consultation</button>
-
-        <div class="carousel-btn prev" onclick="changeHeroSlide(-1)">
-            <i class="fa-solid fa-chevron-left"></i>
-        </div>
-        <div class="carousel-btn next" onclick="changeHeroSlide(1)">
-            <i class="fa-solid fa-chevron-right"></i>
-        </div>
+    <section class="hero hero-banner-only" id="hero-bg" aria-label="Golden Eagle Consultancy home banner">
+        <picture class="hero-banner-picture">
+            <source media="(max-width: 767px)" srcset="https://res.cloudinary.com/s3twu1xw/image/upload/f_auto,q_auto/WhatsApp_Image_2026-12-12_at_8.13.45_PM">
+            <img src="https://res.cloudinary.com/s3twu1xw/image/upload/f_auto,q_auto/Golden_Eagle_Immigration_Services_Banner" alt="Golden Eagle Consultancy" fetchpriority="high">
+        </picture>
     </section>
 
     <!-- Section 2: Customer's Speak -->
