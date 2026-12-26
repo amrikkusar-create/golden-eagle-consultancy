@@ -4230,3 +4230,46 @@ section[id], footer[id] { scroll-margin-top: 88px; }
         z-index: 10000;
     }
 }
+
+
+/* --- Instagram feed in Insights Hub --- */
+.instagram-feed-container {
+    width: 100%;
+    min-width: 0;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 8px 0;
+    overflow: hidden;
+}
+
+.instagram-feed-container .elfsight-app-74c3e7ca-fbb3-4fad-b1a9-bf4f006ad8bb {
+    width: 100%;
+    min-height: 220px;
+}
+
+@media (max-width: 767px) {
+    .insights-section {
+        padding: 44px 16px;
+    }
+
+    .insights-header {
+        margin-bottom: 24px;
+        padding-bottom: 36px;
+    }
+
+    .insights-title {
+        font-size: 23px;
+    }
+
+    .insights-header .btn-see-all {
+        top: auto;
+        bottom: 0;
+        right: 50%;
+        transform: translateX(50%);
+        white-space: nowrap;
+    }
+
+    .instagram-feed-container {
+        padding: 0;
+    }
+}
