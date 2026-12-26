@@ -5,7 +5,7 @@
 }
 *{box-sizing:border-box}
 html{min-height:100%;scroll-behavior:smooth}
-body{margin:0;min-height:100vh;background:radial-gradient(circle at 12% 12%,#e5f5f0 0,transparent 30%),radial-gradient(circle at 90% 35%,#f1edff 0,transparent 26%),var(--canvas);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+body{margin:0;min-height:100vh;background:linear-gradient(rgba(248,252,255,.78),rgba(248,252,255,.82)),url('https://static.vecteezy.com/system/resources/thumbnails/070/364/011/small/a-blurry-blue-and-white-background-with-a-blurred-sky-free-photo.jpg') center center / cover fixed;color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;-webkit-font-smoothing:antialiased}
 button,input,select{font:inherit}
 .booking-header{height:82px;padding:10px max(5%,calc((100% - 1180px)/2));display:flex;align-items:center;justify-content:space-between;gap:18px;background:rgba(255,255,255,.92);border-bottom:1px solid var(--line)}
 .brand{display:flex;align-items:center;color:var(--ink);font-weight:850;text-decoration:none}
