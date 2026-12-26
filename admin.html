@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#071b2e">
+  <title>Owner Booking Panel | Golden Eagle Consultancy</title>
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+  <header><a href="index.html">GOLDEN EAGLE <span>CONSULTANCY</span></a><button id="logout" class="hidden">Sign Out</button></header>
+  <main>
+    <section id="login-card" class="card login-card">
+      <p class="eyebrow">PRIVATE OWNER ACCESS</p><h1>Booking Panel</h1>
+      <p>Sign in to review consultation requests and payment proofs.</p>
+      <form id="login-form"><label>Owner Password<input id="owner-password" type="password" autocomplete="current-password" required></label><button type="submit">Sign In</button><p id="login-error" class="error" role="alert"></p></form>
+    </section>
+    <section id="dashboard" class="hidden">
+      <div class="dash-heading"><div><p class="eyebrow">CONSULTATION MANAGEMENT</p><h1>Booking Requests</h1><p>Review customer details and payment screenshots, then accept or reject each request.</p></div><button id="refresh">Refresh</button></div>
+      <div id="notice" role="status"></div>
+      <div id="bookings" class="booking-list"></div>
+    </section>
+  </main>
+  <script src="admin.js"></script>
+</body>
+</html>
