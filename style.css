@@ -4775,3 +4775,21 @@ footer.site-footer .footer-bottom strong { color: #f4d79b !important; }
     footer.site-footer .footer-divider { margin-top: 32px; }
     footer.site-footer .footer-bottom { line-height: 1.8; }
 }
+
+
+/* Keep footer contact details in simple, clear white text. */
+footer.site-footer .contact-info-item,
+footer.site-footer .contact-info-item span,
+footer.site-footer .contact-info-item a {
+    color: #ffffff !important;
+}
+footer.site-footer .contact-info-item > i {
+    color: #ffffff !important;
+}
+footer.site-footer .contact-info-item a {
+    text-decoration: none;
+}
+footer.site-footer .contact-info-item a:hover {
+    color: #ffffff !important;
+    text-decoration: underline;
+}
