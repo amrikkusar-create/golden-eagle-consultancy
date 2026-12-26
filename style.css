@@ -4485,13 +4485,13 @@ section[id], footer[id] { scroll-margin-top: 88px; }
 }
 
 
-/* Desktop: keep the banner 560–600px tall while showing the full artwork. */
+/* Desktop: slightly smaller banner, keeping the full artwork visible without cropping. */
 @media (min-width: 901px) {
     #hero-bg.hero-banner-only {
         width: 100% !important;
-        height: clamp(560px, calc(100vh - 82px), 600px) !important;
-        min-height: 560px !important;
-        max-height: 600px !important;
+        height: clamp(500px, calc(100vh - 142px), 540px) !important;
+        min-height: 500px !important;
+        max-height: 540px !important;
         overflow: hidden;
         display: flex !important;
         align-items: center;
