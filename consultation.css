@@ -108,3 +108,11 @@ button:focus-visible,a:focus-visible{outline:3px solid rgba(22,140,131,.35);outl
  .payment-actions .primary-btn,.payment-actions .secondary-btn{width:100%;min-height:47px}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
+
+/* Improve appointment form readability on desktop screens */
+@media(min-width:651px){
+ .field-grid>label{font-size:15px;gap:10px}
+ .field-grid input:not([type=file]),.field-grid select{font-size:15px;min-height:54px;padding:14px 16px}
+ .field-grid input::placeholder{font-size:14px}
+ .field-grid select option{font-size:15px}
+}
