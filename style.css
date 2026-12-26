@@ -4446,3 +4446,19 @@ section[id], footer[id] { scroll-margin-top: 88px; }
         background-color: #071b2e !important;
     }
 }
+
+
+/* Mobile hero: match the portrait artwork ratio so contain leaves no empty bands above or below. */
+@media (max-width: 767px) {
+    #hero-bg.hero {
+        width: 100%;
+        height: auto !important;
+        aspect-ratio: 9 / 16;
+        min-height: 0 !important;
+        max-height: none !important;
+        padding: 0 !important;
+        background-size: contain !important;
+        background-position: center center !important;
+        background-repeat: no-repeat !important;
+    }
+}
