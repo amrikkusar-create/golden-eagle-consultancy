@@ -111,3 +111,21 @@ button:focus-visible,a:focus-visible{outline:3px solid rgba(196,154,66,.55);outl
  .payment-actions .primary-btn,.payment-actions .secondary-btn{width:100%;min-height:47px}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
+
+/* Soft gold glow for the Continue actions */
+#continue-payment,#continue-submit{
+  background:linear-gradient(135deg,#e4bd68,#c49a42);
+  color:#142538;
+  box-shadow:0 0 0 1px rgba(255,255,255,.35) inset,0 0 12px rgba(196,154,66,.42),0 7px 18px rgba(196,154,66,.28);
+  animation:continueGlow 2.4s ease-in-out infinite;
+}
+#continue-payment:hover,#continue-submit:hover{
+  background:linear-gradient(135deg,#f0d18b,#d0a64f);
+  box-shadow:0 0 0 1px rgba(255,255,255,.45) inset,0 0 20px rgba(196,154,66,.62),0 9px 22px rgba(196,154,66,.34);
+  transform:translateY(-2px);
+}
+@keyframes continueGlow{
+  0%,100%{box-shadow:0 0 0 1px rgba(255,255,255,.3) inset,0 0 10px rgba(196,154,66,.32),0 7px 16px rgba(196,154,66,.22)}
+  50%{box-shadow:0 0 0 1px rgba(255,255,255,.4) inset,0 0 19px rgba(196,154,66,.62),0 8px 20px rgba(196,154,66,.3)}
+}
+@media(prefers-reduced-motion:reduce){#continue-payment,#continue-submit{animation:none}}
