@@ -4485,32 +4485,24 @@ section[id], footer[id] { scroll-margin-top: 88px; }
 }
 
 
-/* Show the complete desktop banner image without cropping. */
-@media (min-width: 901px) {
-    #hero-bg.hero-banner-only .hero-banner-picture img {
-        height: auto;
-        object-fit: contain;
-        object-position: center center;
-    }
-}
-
-/* Desktop: use a taller, edge-to-edge hero banner with cover cropping. */
+/* Desktop: show the complete home banner artwork without cropping. */
 @media (min-width: 901px) {
     #hero-bg.hero-banner-only {
-        height: min(600px, calc(100vh - 82px)) !important;
-        min-height: 560px !important;
+        height: auto !important;
+        min-height: 0 !important;
         max-height: none !important;
-        overflow: hidden;
+        overflow: visible;
     }
 
     #hero-bg.hero-banner-only .hero-banner-picture {
-        height: 100%;
+        height: auto;
     }
 
     #hero-bg.hero-banner-only .hero-banner-picture img {
+        display: block;
         width: 100%;
-        height: 100%;
-        object-fit: cover;
+        height: auto;
+        object-fit: contain;
         object-position: center center;
     }
 }
