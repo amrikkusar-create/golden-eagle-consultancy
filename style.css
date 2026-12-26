@@ -4485,11 +4485,11 @@ section[id], footer[id] { scroll-margin-top: 88px; }
 }
 
 
-/* Reduce the home banner height on desktop without changing mobile artwork. */
+/* Show the complete desktop banner image without cropping. */
 @media (min-width: 901px) {
     #hero-bg.hero-banner-only .hero-banner-picture img {
-        height: 460px;
-        object-fit: cover;
+        height: auto;
+        object-fit: contain;
         object-position: center center;
     }
 }
