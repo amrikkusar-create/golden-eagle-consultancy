@@ -4099,3 +4099,13 @@ section[id], footer[id] { scroll-margin-top: 88px; }
     header .header-actions .mobile-nav-menu > nav { display: none !important; }
     header .header-actions .mobile-nav-menu[open] > nav { display: flex !important; }
 }
+
+
+/* Mobile hero: hide promotional copy and CTA while preserving the existing background image. */
+@media (max-width: 767px) {
+    #hero-bg.hero > #hero-title,
+    #hero-bg.hero > #hero-subtitle,
+    #hero-bg.hero > .btn-consultation {
+        display: none !important;
+    }
+}
