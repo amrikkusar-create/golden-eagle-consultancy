@@ -274,3 +274,43 @@ document.addEventListener('DOMContentLoaded', () => {
     initVideoSlideshow();
     initReviewsCarousel();
 });
+
+
+// Mobile navigation: close the menu after a destination is selected,
+// support Escape, and keep the menu's expanded state accessible.
+document.addEventListener('DOMContentLoaded', () => {
+    const menu = document.querySelector('.mobile-nav-menu');
+    if (!menu) return;
+
+    const summary = menu.querySelector(':scope > summary');
+    const links = menu.querySelectorAll('nav a');
+
+    const syncExpandedState = () => {
+        if (summary) summary.setAttribute('aria-expanded', menu.open ? 'true' : 'false');
+    };
+
+    menu.addEventListener('toggle', syncExpandedState);
+    syncExpandedState();
+
+    links.forEach(link => {
+        link.addEventListener('click', () => {
+            menu.open = false;
+            syncExpandedState();
+        });
+    });
+
+    document.addEventListener('keydown', event => {
+        if (event.key === 'Escape' && menu.open) {
+            menu.open = false;
+            if (summary) summary.focus();
+            syncExpandedState();
+        }
+    });
+
+    document.addEventListener('click', event => {
+        if (menu.open && !menu.contains(event.target)) {
+            menu.open = false;
+            syncExpandedState();
+        }
+    });
+});
