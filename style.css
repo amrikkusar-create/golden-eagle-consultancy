@@ -4522,17 +4522,24 @@ section[id], footer[id] { scroll-margin-top: 88px; }
     }
 }
 
-/* Mobile enquiry card: remove excess space below the WhatsApp submit area. */
+/* Mobile enquiry card: remove the visible gap below the WhatsApp submit button. */
 @media (max-width: 767px) {
     .enquiry-form-card {
-        padding-bottom: 8px;
+        padding-bottom: 0 !important;
     }
 
     #whatsapp-enquiry-form {
-        margin-bottom: 0;
+        margin-bottom: 0 !important;
     }
 
+    #whatsapp-enquiry-form .btn-form-submit {
+        display: block;
+        margin-bottom: 0 !important;
+    }
+
+    /* Keep the explanatory note on desktop; hide it on mobile to end the card at the button. */
     #whatsapp-enquiry-form .whatsapp-form-note {
-        margin: 8px 0 0;
+        display: none !important;
+        margin: 0 !important;
     }
 }
