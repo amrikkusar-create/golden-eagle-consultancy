@@ -4793,3 +4793,10 @@ footer.site-footer .contact-info-item a:hover {
     color: #ffffff !important;
     text-decoration: underline;
 }
+
+
+/* Use Arial throughout the footer for a clean, consistent appearance. */
+footer.site-footer,
+footer.site-footer * {
+    font-family: Arial, Helvetica, sans-serif !important;
+}
