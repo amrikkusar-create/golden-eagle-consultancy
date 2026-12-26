@@ -4092,3 +4092,10 @@ section[id], footer[id] { scroll-margin-top: 88px; }
     button, a, [role="button"], summary { touch-action: manipulation; }
     .testimonial-slide-arrow, .nav-arrow, .carousel-circle-btn { min-width: 40px; min-height: 40px; }
 }
+
+
+/* Ensure the compact dropdown is closed by default at tablet/mobile widths. */
+@media (max-width: 900px) {
+    header .header-actions .mobile-nav-menu > nav { display: none !important; }
+    header .header-actions .mobile-nav-menu[open] > nav { display: flex !important; }
+}
