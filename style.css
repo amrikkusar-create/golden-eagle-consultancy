@@ -4579,3 +4579,21 @@ section[id], footer[id] { scroll-margin-top: 88px; }
 .hero-consultation-cta .btn-consultation:hover {
     background: #4FC2EC !important;
 }
+
+/* Use the requested sky-blue color on the three homepage action buttons. */
+.hero-consultation-cta .btn-consultation,
+.trustpilot-block .btn-trustpilot,
+.enquiry-form-card .btn-form-submit {
+    background: #65D0F4 !important;
+    background-color: #65D0F4 !important;
+    color: #ffffff !important;
+    box-shadow: 0 4px 12px rgba(101, 208, 244, 0.30);
+}
+
+.hero-consultation-cta .btn-consultation:hover,
+.trustpilot-block .btn-trustpilot:hover,
+.enquiry-form-card .btn-form-submit:hover {
+    background: #65D0F4 !important;
+    background-color: #65D0F4 !important;
+    color: #ffffff !important;
+}
