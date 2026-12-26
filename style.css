@@ -4435,3 +4435,14 @@ section[id], footer[id] { scroll-margin-top: 88px; }
 #insights .instagram-feed-container [class*="WidgetLink"] {
     display: none !important;
 }
+
+
+/* Mobile hero: show the complete original artwork without cropping. */
+@media (max-width: 767px) {
+    #hero-bg.hero {
+        background-size: contain !important;
+        background-position: center center !important;
+        background-repeat: no-repeat !important;
+        background-color: #071b2e !important;
+    }
+}
