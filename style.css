@@ -4485,13 +4485,17 @@ section[id], footer[id] { scroll-margin-top: 88px; }
 }
 
 
-/* Desktop: fixed-height, full-width home banner. */
+/* Desktop: fixed 1920px-wide, 520px-high home banner. */
 @media (min-width: 901px) {
     #hero-bg.hero-banner-only {
-        width: 100% !important;
+        width: 1920px !important;
+        min-width: 1920px !important;
+        max-width: 1920px !important;
         height: 520px !important;
         min-height: 520px !important;
         max-height: 520px !important;
+        margin-left: auto !important;
+        margin-right: auto !important;
         overflow: hidden;
         display: flex !important;
         align-items: center;
