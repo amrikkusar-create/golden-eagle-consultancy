@@ -4209,3 +4209,24 @@ section[id], footer[id] { scroll-margin-top: 88px; }
         line-height: 1.35;
     }
 }
+
+
+/* Keep the Services dropdown aligned within the viewport on desktop and tablet widths. */
+@media (min-width: 768px) {
+    header .header-actions .desktop-nav .services-nav-dropdown {
+        position: relative;
+    }
+
+    header .header-actions .desktop-nav .services-nav-menu {
+        left: auto !important;
+        right: 0 !important;
+        width: 300px;
+        min-width: 0;
+        max-width: calc(100vw - 24px);
+        max-height: calc(100vh - 100px);
+        overflow-x: hidden;
+        overflow-y: auto;
+        box-sizing: border-box;
+        z-index: 10000;
+    }
+}
