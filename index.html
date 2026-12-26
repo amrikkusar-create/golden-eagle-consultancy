@@ -483,7 +483,7 @@
     <section class="enquiry-section" id="enquiry">
         <div class="enquiry-left">
             <h2 class="enquiry-heading-main">You have Questions,<br>We have Answers.</h2>
-            <p class="enquiry-subtext">Our team is available 24/7 to assist.</p>
+            <p class="enquiry-subtext">Our team is available to assist with your enquiry.</p>
 
             <h3 class="location-title">Location</h3>
             <p class="head-office-label">Head Office:</p>
@@ -492,98 +492,87 @@
             </p>
 
             <div class="contact-detail">
-                
-            </div>
-            <div class="contact-detail">
                 <i class="fa-solid fa-phone"></i> Phone: +91 88475 15050
             </div>
         </div>
 
         <div class="enquiry-form-card">
             <h3 class="form-title">How may I help you today?</h3>
-            <form onsubmit="handleFormSubmit(event)">
+            <form id="whatsapp-enquiry-form" onsubmit="handleFormSubmit(event)">
                 <div class="form-row">
                     <div class="form-group">
-                        <input type="text" class="form-control" placeholder="Full Name" required>
+                        <input type="text" class="form-control" name="fullName" placeholder="Full Name" aria-label="Full Name" autocomplete="name" required>
                     </div>
                     <div class="form-group">
-                        <input type="email" class="form-control" placeholder="Email" required>
+                        <input type="email" class="form-control" name="email" placeholder="Email" aria-label="Email" autocomplete="email" required>
                     </div>
                 </div>
 
                 <div class="form-row">
                     <div class="form-group">
-                        <input type="text" class="form-control" placeholder="City" required>
+                        <input type="text" class="form-control" name="city" placeholder="City" aria-label="City" autocomplete="address-level2" required>
                     </div>
                     <div class="form-group phone-input-group">
-                        <select class="form-control phone-prefix">
-                            <option value="+91">IN +91</option>
+                        <select class="form-control phone-prefix" name="phonePrefix" aria-label="Country calling code" required>
+                            <option value="+91" selected>IN +91</option>
                             <option value="+1">US +1</option>
                             <option value="+44">UK +44</option>
                         </select>
-                        <input type="tel" class="form-control phone-number" placeholder="Phone Num" required>
+                        <input type="tel" class="form-control phone-number" name="phoneNumber" placeholder="Mobile Number" aria-label="Mobile Number" autocomplete="tel-national" required>
                     </div>
                 </div>
 
                 <div class="form-row">
                     <div class="form-group">
-                        <input type="number" class="form-control" placeholder="Age" required>
+                        <input type="number" class="form-control" name="age" placeholder="Age" aria-label="Age" min="1" max="120" required>
                     </div>
                     <div class="form-group">
-                        <input type="text" class="form-control" placeholder="Occupation" required>
-                    </div>
-                </div>
-
-                <div class="form-row">
-                    <div class="form-group">
-                        <select class="form-control" required>
-                            <option value="" disabled selected hidden>Qualification</option>
-                            <option value="bachelors">Bachelor's Degree</option>
-                            <option value="masters">Master's Degree</option>
-                            <option value="phd">PhD / Doctorate</option>
-                            <option value="diploma">Diploma</option>
-                            <option value="other">Other</option>
-                        </select>
-                    </div>
-                    <div class="form-group">
-                        <input type="text" class="form-control" placeholder="Work Experience" required>
+                        <input type="text" class="form-control" name="occupation" placeholder="Occupation" aria-label="Occupation" required>
                     </div>
                 </div>
 
                 <div class="form-row">
                     <div class="form-group">
-                        <select class="form-control" required>
+                        <input type="text" class="form-control" name="workExperience" placeholder="Work Experience (e.g. 3 years)" aria-label="Work Experience" required>
+                    </div>
+                    <div class="form-group">
+                        <select class="form-control" name="visaType" aria-label="Visa Type" required>
                             <option value="" disabled selected hidden>Visa Type</option>
-                            <option value="pr">PR Visa</option>
-                            <option value="work">Work Visa</option>
-                            <option value="study">Study Visa</option>
-                            <option value="business">Business / Investor Visa</option>
-                            <option value="tourist">Tourist / Visit Visa</option>
+                            <option value="PR Visa">PR Visa</option>
+                            <option value="Work Visa">Work Visa</option>
+                            <option value="Study Visa">Study Visa</option>
+                            <option value="Business / Investor Visa">Business / Investor Visa</option>
+                            <option value="Tourist / Visit Visa">Tourist / Visit Visa</option>
                         </select>
                     </div>
                 </div>
 
                 <div class="form-row">
                     <div class="form-group">
-                        <select class="form-control" required>
-                            <option value="" disabled selected hidden>Country Applied</option>
-                            <option value="canada">Canada</option>
-                            <option value="australia">Australia</option>
-                            <option value="usa">USA</option>
-                            <option value="uk">UK</option>
-                            <option value="europe">Europe</option>
-                            <option value="uae">UAE</option>
+                        <select class="form-control" name="countryApplied" aria-label="Country Applied For" required>
+                            <option value="" disabled selected hidden>Country Applied For</option>
+                            <option value="Canada">Canada</option>
+                            <option value="Australia">Australia</option>
+                            <option value="USA">USA</option>
+                            <option value="UK">UK</option>
+                            <option value="Europe / Schengen">Europe / Schengen</option>
+                            <option value="UAE">UAE</option>
+                            <option value="New Zealand">New Zealand</option>
+                            <option value="Other">Other</option>
                         </select>
                     </div>
                 </div>
 
                 <div class="form-row">
                     <div class="form-group">
-                        <textarea class="form-control" placeholder="Message"></textarea>
+                        <textarea class="form-control" name="message" placeholder="Message (optional)" aria-label="Message" rows="4"></textarea>
                     </div>
                 </div>
 
-                <button type="submit" class="btn-form-submit">Submit</button>
+                <button type="submit" class="btn-form-submit">
+                    <i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Submit via WhatsApp
+                </button>
+                <p class="whatsapp-form-note">Your details will be placed in a WhatsApp message. Please press Send in WhatsApp to submit your enquiry.</p>
             </form>
         </div>
     </section>
