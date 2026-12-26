@@ -4417,3 +4417,21 @@ section[id], footer[id] { scroll-margin-top: 88px; }
         box-sizing: border-box !important;
     }
 }
+
+
+/* Hide Elfsight's "Free Instagram Feed Widget" attribution badge. */
+#insights .instagram-feed-container a[href*="elfsight.com"],
+#insights .instagram-feed-container [class*="branding"],
+#insights .instagram-feed-container [class*="Branding"],
+#insights .instagram-feed-container [class*="watermark"],
+#insights .instagram-feed-container [class*="Watermark"] {
+    /* Intentionally left visible unless it is the dedicated attribution element. */
+}
+
+#insights .instagram-feed-container .eapps-instagram-feed-footer,
+#insights .instagram-feed-container .eapps-instagram-feed-footer-inner,
+#insights .instagram-feed-container a[href*="elfsight.com"][class*="badge"],
+#insights .instagram-feed-container [class*="widget-link"],
+#insights .instagram-feed-container [class*="WidgetLink"] {
+    display: none !important;
+}
