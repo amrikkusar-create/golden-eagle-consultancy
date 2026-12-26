@@ -4568,3 +4568,14 @@ section[id], footer[id] { scroll-margin-top: 88px; }
         max-width: 340px;
     }
 }
+
+/* Ensure the homepage consultation CTA keeps the requested sky-blue color
+   over older button theme overrides. */
+.hero-consultation-cta .btn-consultation {
+    background: #65D0F4 !important;
+    color: #ffffff;
+    box-shadow: 0 4px 12px rgba(101, 208, 244, 0.35);
+}
+.hero-consultation-cta .btn-consultation:hover {
+    background: #4FC2EC !important;
+}
