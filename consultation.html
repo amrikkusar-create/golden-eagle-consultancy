@@ -34,9 +34,9 @@
         <h2>Your Details</h2>
         <p class="panel-note">Enter your contact details and select a suitable date and time.</p>
         <div class="field-grid">
-          <label>Full Name <span>*</span><input name="fullName" type="text" autocomplete="name" placeholder="Your full name" required></label>
-          <label>Mobile Number <span>*</span><input name="mobile" type="tel" autocomplete="tel" inputmode="tel" placeholder="Your mobile number" required></label>
-          <label>Email Address <span>*</span><input name="email" type="email" autocomplete="email" placeholder="Your email address" required></label>
+          <label>Full Name<input name="fullName" type="text" autocomplete="name" placeholder="Your full name" required></label>
+          <label>Mobile Number<input name="mobile" type="tel" autocomplete="tel" inputmode="tel" placeholder="Your mobile number" required></label>
+          <label>Email Address<input name="email" type="email" autocomplete="email" placeholder="Your email address" required></label>
           <label>Visa Service
             <select name="consultationTopic">
               <option value="Visa consultation">Visa consultation</option>
@@ -47,8 +47,8 @@
               <option value="Other immigration query">Other immigration query</option>
             </select>
           </label>
-          <label>Preferred Date <span>*</span><input name="appointmentDate" id="appointment-date" type="date" required></label>
-          <label>Preferred Time <span>*</span><input name="appointmentTime" type="time" required></label>
+          <label>Preferred Date<input name="appointmentDate" id="appointment-date" type="date" required></label>
+          <label>Preferred Time<input name="appointmentTime" type="time" required></label>
         </div>
         <p class="availability-note"><i class="fa-regular fa-calendar-check"></i> Your selected date and time are requests. Our team will contact you to confirm availability.</p>
         <button class="primary-btn" type="button" id="continue-payment">Continue <i class="fa-solid fa-arrow-right"></i></button>
@@ -85,8 +85,8 @@
         <h2>Payment Details</h2>
         <p class="panel-note">Enter your payment reference and choose your payment screenshot. WhatsApp will open with your appointment details. Attach the screenshot before sending.</p>
         <div class="field-grid">
-          <label>UPI Transaction Reference (UTR) <span>*</span><input name="transactionId" type="text" placeholder="Enter your UPI transaction reference" required></label>
-          <label class="upload-field">Payment Screenshot <span>*</span>
+          <label>UPI Transaction Reference (UTR)<input name="transactionId" type="text" placeholder="Enter your UPI transaction reference" required></label>
+          <label class="upload-field">Payment Screenshot
             <input name="paymentScreenshot" id="payment-screenshot" type="file" accept="image/*" required>
             <small>Upload a clear screenshot of your successful payment.</small>
             <span id="file-name" class="file-name">No file selected</span>
