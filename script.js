@@ -294,6 +294,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
     links.forEach(link => {
         link.addEventListener('click', () => {
+            // Visa category links expand their country list; they must not close the menu.
+            if (link.matches('.tourist-visa-trigger, .work-visa-trigger, .study-visa-trigger')) return;
             menu.open = false;
             syncExpandedState();
         });
@@ -345,6 +347,7 @@ document.addEventListener('DOMContentLoaded', () => {
         link.addEventListener('click', event => {
             if (!window.matchMedia('(max-width: 767px)').matches) return;
             event.preventDefault();
+            event.stopPropagation();
             const shouldOpen = !submenu.classList.contains('mobile-category-open');
             closeAllCategories();
             if (shouldOpen) {
