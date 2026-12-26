@@ -116,3 +116,5 @@ button:focus-visible,a:focus-visible{outline:3px solid rgba(22,140,131,.35);outl
  .field-grid input::placeholder{font-size:14px}
  .field-grid select option{font-size:15px}
 }
+/* Keep text typed by visitors regular-weight, not bold */
+.field-grid input{font-weight:400}
