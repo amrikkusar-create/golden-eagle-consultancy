@@ -118,3 +118,11 @@ button:focus-visible,a:focus-visible{outline:3px solid rgba(22,140,131,.35);outl
 }
 /* Keep text typed by visitors regular-weight, not bold */
 .field-grid input{font-weight:400}
+
+/* Booking submission confirmation */
+.success-mark{width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:#e3f7ed;color:#168c61;font-size:25px;margin:0 auto 18px}
+#success-panel{text-align:center;border-radius:16px;margin-top:0}
+#success-panel h2{font-size:25px;color:#263746}
+#success-panel>p{color:#71808c;line-height:1.7;font-size:14px}
+#success-panel .panel-note{margin:12px auto 0}
+.primary-btn:disabled{opacity:.65;cursor:wait;transform:none}
