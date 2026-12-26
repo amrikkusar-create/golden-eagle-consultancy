@@ -4795,10 +4795,10 @@ footer.site-footer .contact-info-item a:hover {
 }
 
 
-/* Use Arial throughout the footer for a clean, consistent appearance. */
-footer.site-footer,
-footer.site-footer * {
-    font-family: Arial, Helvetica, sans-serif !important;
+/* Set the footer's base font without overriding icon-font families.
+   Font Awesome icons must keep their own font-family to render correctly. */
+footer.site-footer {
+    font-family: Arial, Helvetica, sans-serif;
 }
 
 
