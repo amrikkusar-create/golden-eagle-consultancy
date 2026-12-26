@@ -4868,3 +4868,107 @@ footer.site-footer .contact-info-item > i {
     color: #65D0F4 !important;
     font-size: 14px;
 }
+
+
+/* Premium light footer theme: warm ivory, crisp white and refined champagne gold. */
+footer.site-footer {
+    position: relative;
+    overflow: hidden;
+    padding: 66px 5% 28px;
+    color: #344054 !important;
+    background:
+        radial-gradient(circle at 8% 0%, rgba(213,177,105,.13), transparent 30%),
+        linear-gradient(135deg, #fffdf8 0%, #f8f5ed 52%, #ffffff 100%) !important;
+    border-top: 1px solid #eee5d4;
+}
+footer.site-footer::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 5%;
+    right: 5%;
+    height: 3px;
+    background: linear-gradient(90deg, transparent, #c9a45c, #ead8ad, #c9a45c, transparent);
+}
+footer.site-footer .footer-content {
+    position: relative;
+    max-width: 1320px;
+    margin: 0 auto;
+    gap: 42px;
+}
+footer.site-footer .footer-col {
+    color: #475467 !important;
+}
+footer.site-footer .footer-col p {
+    color: #667085 !important;
+    line-height: 1.8;
+}
+footer.site-footer .footer-section-title,
+footer.site-footer .footer-contact-title {
+    color: #182230 !important;
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 1.1px;
+    text-transform: uppercase;
+}
+footer.site-footer .footer-section-title::after,
+footer.site-footer .footer-contact-title::after {
+    background: linear-gradient(90deg, #bd9852, #e7d5ad) !important;
+}
+footer.site-footer .footer-links-list a {
+    color: #596579 !important;
+    transition: color .2s ease, padding-left .2s ease;
+}
+footer.site-footer .footer-links-list a:hover {
+    color: #9a742f !important;
+}
+footer.site-footer .footer-socials a {
+    color: #8b6a32 !important;
+    background: #ffffff !important;
+    border: 1px solid #e9dfcb !important;
+    box-shadow: 0 5px 16px rgba(35,42,52,.06);
+}
+footer.site-footer .footer-socials a:hover {
+    color: #ffffff !important;
+    background: #b18a45 !important;
+    border-color: #b18a45 !important;
+}
+footer.site-footer .footer-trustpilot-badge {
+    color: #344054 !important;
+    background: #ffffff !important;
+    border: 1px solid #e8dfcf !important;
+    box-shadow: 0 5px 16px rgba(35,42,52,.05);
+}
+footer.site-footer .footer-trustpilot-badge i {
+    color: #00a878 !important;
+}
+footer.site-footer .contact-info-item,
+footer.site-footer .contact-info-item span,
+footer.site-footer .contact-info-item a {
+    color: #596579 !important;
+}
+footer.site-footer .contact-info-item > i {
+    color: #9a742f !important;
+    background: #fffaf0 !important;
+    border: 1px solid #e9ddc5 !important;
+}
+footer.site-footer .contact-info-item a:hover {
+    color: #9a742f !important;
+}
+footer.site-footer .footer-divider {
+    background: linear-gradient(90deg, transparent, #dfcfad, #eee5d5, transparent) !important;
+}
+footer.site-footer .footer-bottom {
+    color: #7b8492 !important;
+}
+footer.site-footer .footer-bottom strong {
+    color: #8d6a2f !important;
+}
+@media (max-width: 650px) {
+    footer.site-footer {
+        padding: 48px 20px 24px;
+    }
+    footer.site-footer .footer-content {
+        gap: 30px;
+    }
+}
