@@ -99,6 +99,7 @@ app.post('/api/owner/logout', (_req, res) => {
   res.json({ ok: true });
 });
 app.get('/api/owner/session', isOwner, (_req, res) => res.json({ authenticated: true }));
+app.get('/api/health', (_req, res) => res.json({ ok: true }));
 
 app.post('/api/bookings', upload.single('paymentScreenshot'), async (req, res) => {
   try {
