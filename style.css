@@ -4315,3 +4315,15 @@ section[id], footer[id] { scroll-margin-top: 88px; }
         padding-top: 0;
     }
 }
+
+
+/* Hide the Instagram Follow Us button on mobile only. */
+@media (max-width: 767px) {
+    #insights .insights-header .btn-see-all {
+        display: none !important;
+    }
+
+    #insights .insights-header {
+        padding-bottom: 0;
+    }
+}
