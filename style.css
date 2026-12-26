@@ -4273,3 +4273,45 @@ section[id], footer[id] { scroll-margin-top: 88px; }
         padding: 0;
     }
 }
+
+
+/* Center the Instagram feed across the full page width. */
+#insights.insights-section {
+    width: 100%;
+    max-width: none;
+    box-sizing: border-box;
+    margin-left: 0;
+    margin-right: 0;
+    padding-left: clamp(20px, 4vw, 72px);
+    padding-right: clamp(20px, 4vw, 72px);
+}
+
+#insights .instagram-feed-container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    width: 100%;
+    max-width: 1500px;
+    margin: 0 auto;
+    padding: 8px 0;
+    box-sizing: border-box;
+}
+
+#insights .instagram-feed-container .elfsight-app-74c3e7ca-fbb3-4fad-b1a9-bf4f006ad8bb {
+    display: block;
+    width: 100%;
+    max-width: 1500px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+@media (max-width: 767px) {
+    #insights.insights-section {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    #insights .instagram-feed-container {
+        padding-top: 0;
+    }
+}
