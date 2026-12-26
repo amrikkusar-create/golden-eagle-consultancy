@@ -4446,3 +4446,40 @@ section[id], footer[id] { scroll-margin-top: 88px; }
         background-color: #071b2e !important;
     }
 }
+
+
+/* Home hero: display only the original banner artwork at its natural aspect ratio. */
+#hero-bg.hero-banner-only {
+    display: block !important;
+    width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow: hidden;
+    line-height: 0 !important;
+    aspect-ratio: auto !important;
+    background: none !important;
+}
+#hero-bg.hero-banner-only::before,
+#hero-bg.hero-banner-only::after {
+    display: none !important;
+    content: none !important;
+}
+#hero-bg.hero-banner-only .hero-banner-picture {
+    display: block;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    line-height: 0;
+}
+#hero-bg.hero-banner-only .hero-banner-picture img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-width: none;
+    margin: 0;
+    padding: 0;
+    object-fit: contain;
+}
