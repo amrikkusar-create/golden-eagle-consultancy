@@ -3253,9 +3253,8 @@ header .header-actions nav .services-nav-dropdown[open] > summary {
     top: 0;
     left: calc(100% - 2px);
 }
-.services-nav-menu > a:first-child:hover + .services-nav-submenu,
-.services-nav-submenu:hover {
-    display: block;
+.services-nav-submenu.mobile-category-open {
+    display: block !important;
 }
 .services-nav-submenu a {
     display: block;
@@ -3295,9 +3294,8 @@ header .header-actions nav .services-nav-dropdown[open] > summary {
     border-radius: 8px;
     box-shadow: 0 10px 28px rgba(0,0,0,.13);
 }
-.services-nav-menu > .work-visa-trigger:hover + .services-nav-work-submenu,
-.services-nav-work-submenu:hover {
-    display: block;
+.services-nav-work-submenu.mobile-category-open {
+    display: block !important;
 }
 .services-nav-work-submenu a {
     display: block;
@@ -3338,9 +3336,8 @@ header .header-actions nav .services-nav-dropdown[open] > summary {
     border-radius: 8px;
     box-shadow: 0 10px 28px rgba(0,0,0,.13);
 }
-.services-nav-menu > .study-visa-trigger:hover + .services-nav-study-submenu,
-.services-nav-study-submenu:hover {
-    display: block;
+.services-nav-study-submenu.mobile-category-open {
+    display: block !important;
 }
 .services-nav-study-submenu a {
     display: block;
