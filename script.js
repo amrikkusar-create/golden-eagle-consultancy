@@ -262,11 +262,36 @@ function closeVideo() {
 }
 
 
-// --- Form Submission Handler ---
+// --- WhatsApp Enquiry Form Submission ---
 function handleFormSubmit(e) {
     e.preventDefault();
-    alert('Thank you for reaching out to Golden Eagle Consultancy! Our specialist team will contact you shortly.');
-    e.target.reset();
+
+    const form = e.currentTarget;
+    if (!form.reportValidity()) return;
+
+    const data = new FormData(form);
+    const phone = `${data.get('phonePrefix')} ${data.get('phoneNumber')}`.trim();
+    const message = [
+        '*NEW ENQUIRY - GOLDEN EAGLE CONSULTANCY*',
+        '',
+        `Full Name: ${data.get('fullName')}`,
+        `Email: ${data.get('email')}`,
+        `City: ${data.get('city')}`,
+        `Mobile Number: ${phone}`,
+        `Age: ${data.get('age')}`,
+        `Occupation: ${data.get('occupation')}`,
+        `Work Experience: ${data.get('workExperience')}`,
+        `Visa Type: ${data.get('visaType')}`,
+        `Country Applied For: ${data.get('countryApplied')}`,
+        `Message: ${data.get('message') || 'Not provided'}`
+    ].join('\n');
+
+    const whatsappUrl = `https://wa.me/918847515050?text=${encodeURIComponent(message)}`;
+    const whatsappWindow = window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
+
+    if (!whatsappWindow) {
+        window.location.href = whatsappUrl;
+    }
 }
 
 // Initialize components when DOM is ready
