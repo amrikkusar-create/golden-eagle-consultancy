@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#071b2e">
+  <title>Book Online Consultation | Golden Eagle Consultancy</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="consultation.css">
+</head>
+<body>
+  <header class="booking-header">
+    <a class="brand" href="index.html" aria-label="Golden Eagle Consultancy home">
+      <img src="https://res.cloudinary.com/s3twu1xw/image/upload/f_auto,q_auto/Golden_Eagle_Consultancy_Emblem" alt="Golden Eagle Consultancy">
+      <span>GOLDEN EAGLE <small>CONSULTANCY</small></span>
+    </a>
+    <a class="back-link" href="index.html"><i class="fa-solid fa-arrow-left"></i> Back to website</a>
+  </header>
+
+  <main class="booking-main">
+    <div class="intro">
+      <p class="eyebrow">PERSONALISED GUIDANCE</p>
+      <h1>Book Your Online Consultation</h1>
+      <p>Choose your preferred date and time, pay the consultation fee, and submit your payment proof.</p>
+    </div>
+
+    <div class="steps" aria-label="Booking steps">
+      <div class="step active" data-step-indicator="1"><span>1</span><small>Appointment</small></div>
+      <div class="step" data-step-indicator="2"><span>2</span><small>Payment</small></div>
+      <div class="step" data-step-indicator="3"><span>3</span><small>Submit</small></div>
+    </div>
+
+    <form id="consultation-form" class="booking-card">
+      <section class="booking-panel" id="appointment-panel">
+        <h2>Choose your appointment</h2>
+        <p class="panel-note">Select your preferred date and time. Your appointment will be confirmed after payment verification and availability confirmation.</p>
+        <div class="field-grid">
+          <label>Full Name <span>*</span><input name="fullName" type="text" autocomplete="name" placeholder="Enter your full name" required></label>
+          <label>Mobile Number <span>*</span><input name="mobile" type="tel" autocomplete="tel" inputmode="tel" placeholder="Enter mobile number" required></label>
+          <label>Email Address <span>*</span><input name="email" type="email" autocomplete="email" placeholder="Enter email address" required></label>
+          <label>Consultation About
+            <select name="consultationTopic">
+              <option value="Visa consultation">Visa consultation</option>
+              <option value="Study visa">Study visa</option>
+              <option value="Work visa">Work visa</option>
+              <option value="Tourist / Visit visa">Tourist / Visit visa</option>
+              <option value="Permanent residency">Permanent residency</option>
+              <option value="Other immigration query">Other immigration query</option>
+            </select>
+          </label>
+          <label>Preferred Date <span>*</span><input name="appointmentDate" id="appointment-date" type="date" required></label>
+          <label>Preferred Time <span>*</span><input name="appointmentTime" type="time" required></label>
+        </div>
+        <p class="availability-note"><i class="fa-regular fa-calendar-check"></i> This is a preferred slot request, not a live availability reservation. Our team will confirm the appointment with you.</p>
+        <button class="primary-btn" type="button" id="continue-payment">Continue to Payment <i class="fa-solid fa-arrow-right"></i></button>
+      </section>
+
+      <section class="booking-panel hidden" id="payment-panel">
+        <h2>Complete your payment</h2>
+        <p class="panel-note">Pay the consultation fee using the UPI QR code or UPI ID below.</p>
+        <div class="fee-card">
+          <span>Online Consultation Fee</span>
+          <strong>₹1,999</strong>
+          <small>One consultation session</small>
+        </div>
+        <div class="payment-layout">
+          <div class="qr-placeholder">
+            <div class="qr-frame"><i class="fa-solid fa-qrcode"></i></div>
+            <strong>UPI QR CODE</strong>
+            <span>Business QR code will be added here</span>
+          </div>
+          <div class="upi-details">
+            <span class="field-caption">Pay using UPI ID</span>
+            <strong id="upi-id">ADD-UPI-ID-HERE</strong>
+            <p>Open any UPI app, scan the QR code or enter the UPI ID, and pay exactly ₹1,999.</p>
+            <div class="payment-warning"><i class="fa-solid fa-shield-halved"></i> Please verify the recipient name in your UPI app before making payment.</div>
+          </div>
+        </div>
+        <div class="payment-actions">
+          <button class="secondary-btn" type="button" id="back-appointment"><i class="fa-solid fa-arrow-left"></i> Back</button>
+          <button class="primary-btn" type="button" id="continue-submit">I Have Paid <i class="fa-solid fa-arrow-right"></i></button>
+        </div>
+      </section>
+
+      <section class="booking-panel hidden" id="submit-panel">
+        <h2>Submit your payment details</h2>
+        <p class="panel-note">Enter your UPI transaction reference and select your payment screenshot. WhatsApp will open with your booking details; attach the selected screenshot there before sending.</p>
+        <div class="field-grid">
+          <label>UPI Transaction ID / UTR <span>*</span><input name="transactionId" type="text" placeholder="Enter transaction reference" required></label>
+          <label class="upload-field">Payment Screenshot <span>*</span>
+            <input name="paymentScreenshot" id="payment-screenshot" type="file" accept="image/*" required>
+            <small>Choose a clear screenshot showing the payment status and transaction details.</small>
+            <span id="file-name" class="file-name">No file selected</span>
+          </label>
+        </div>
+        <label class="confirm-check"><input name="paymentConfirmation" type="checkbox" required> I confirm that I have paid ₹1,999 and the details provided are correct.</label>
+        <div class="payment-actions">
+          <button class="secondary-btn" type="button" id="back-payment"><i class="fa-solid fa-arrow-left"></i> Back</button>
+          <button class="primary-btn" type="submit">Submit Booking on WhatsApp <i class="fa-brands fa-whatsapp"></i></button>
+        </div>
+        <p class="privacy-note">Do not share your UPI PIN, OTP, card number or banking password. Golden Eagle Consultancy will never ask for these details.</p>
+      </section>
+    </form>
+    <p class="support-line">Need help? Contact us on WhatsApp: <a href="https://wa.me/918847515050" target="_blank" rel="noopener noreferrer">+91 88475 15050</a></p>
+  </main>
+  <script src="consultation.js"></script>
+</body>
+</html>
