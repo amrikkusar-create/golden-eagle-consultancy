@@ -314,3 +314,47 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     });
 });
+
+
+// Mobile Services category accordion: expand one category at a time.
+document.addEventListener('DOMContentLoaded', () => {
+    const mobileMenu = document.querySelector('.mobile-nav-menu');
+    if (!mobileMenu) return;
+
+    const categoryLinks = [
+        { trigger: '.tourist-visa-trigger', panel: '.services-nav-submenu' },
+        { trigger: '.work-visa-trigger', panel: '.services-nav-work-submenu' },
+        { trigger: '.study-visa-trigger', panel: '.services-nav-study-submenu' }
+    ];
+
+    const closeAllCategories = () => {
+        categoryLinks.forEach(({ trigger, panel }) => {
+            const link = mobileMenu.querySelector(trigger);
+            const submenu = mobileMenu.querySelector(panel);
+            if (link) link.setAttribute('aria-expanded', 'false');
+            if (submenu) submenu.classList.remove('mobile-category-open');
+        });
+    };
+
+    categoryLinks.forEach(({ trigger, panel }) => {
+        const link = mobileMenu.querySelector(trigger);
+        const submenu = mobileMenu.querySelector(panel);
+        if (!link || !submenu) return;
+
+        link.setAttribute('aria-expanded', 'false');
+        link.addEventListener('click', event => {
+            if (!window.matchMedia('(max-width: 767px)').matches) return;
+            event.preventDefault();
+            const shouldOpen = !submenu.classList.contains('mobile-category-open');
+            closeAllCategories();
+            if (shouldOpen) {
+                submenu.classList.add('mobile-category-open');
+                link.setAttribute('aria-expanded', 'true');
+            }
+        });
+    });
+
+    mobileMenu.addEventListener('toggle', () => {
+        if (!mobileMenu.open) closeAllCategories();
+    });
+});
