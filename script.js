@@ -361,3 +361,34 @@ document.addEventListener('DOMContentLoaded', () => {
         if (!mobileMenu.open) closeAllCategories();
     });
 });
+
+// Visa country selections: take visitors directly to the enquiry section.
+document.addEventListener('DOMContentLoaded', () => {
+    const countryLinks = document.querySelectorAll(
+        '.services-nav-submenu a, .services-nav-work-submenu a, .services-nav-study-submenu a'
+    );
+    const enquirySection = document.querySelector('#enquiry');
+
+    countryLinks.forEach(link => {
+        link.addEventListener('click', event => {
+            if (!enquirySection) return;
+            event.preventDefault();
+
+            const mobileMenu = document.querySelector('.mobile-nav-menu');
+            if (mobileMenu) mobileMenu.open = false;
+
+            document.querySelectorAll(
+                '.services-nav-submenu, .services-nav-work-submenu, .services-nav-study-submenu'
+            ).forEach(panel => panel.classList.remove('mobile-category-open'));
+
+            document.querySelectorAll(
+                '.tourist-visa-trigger, .work-visa-trigger, .study-visa-trigger'
+            ).forEach(trigger => trigger.setAttribute('aria-expanded', 'false'));
+
+            if (window.location.hash !== '#enquiry') {
+                window.history.replaceState(null, '', '#enquiry');
+            }
+            enquirySection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        });
+    });
+});
