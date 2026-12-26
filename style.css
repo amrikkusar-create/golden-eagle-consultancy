@@ -4599,202 +4599,6 @@ section[id], footer[id] { scroll-margin-top: 88px; }
 }
 
 
-/* Alternate footer concept: midnight luxury with champagne and ice-blue accents. */
-footer.site-footer {
-    position: relative;
-    isolation: isolate;
-    overflow: hidden;
-    padding: 72px clamp(22px, 5vw, 76px) 26px;
-    color: #eaf2fb !important;
-    background:
-        radial-gradient(ellipse at 12% 0%, rgba(41, 111, 151, .34), transparent 42%),
-        radial-gradient(ellipse at 88% 100%, rgba(190, 145, 66, .13), transparent 38%),
-        linear-gradient(135deg, #071827 0%, #0b2238 48%, #102e46 100%) !important;
-    border-top: 3px solid #cba45d !important;
-}
-footer.site-footer::before {
-    content: "";
-    position: absolute;
-    z-index: -1;
-    inset: 0;
-    pointer-events: none;
-    opacity: .16;
-    background-image: radial-gradient(rgba(255,255,255,.34) .7px, transparent .7px);
-    background-size: 22px 22px;
-}
-footer.site-footer .footer-content {
-    position: relative;
-    max-width: 1320px;
-    margin: 0 auto;
-    display: grid;
-    grid-template-columns: minmax(260px, 1.45fr) repeat(2, minmax(150px, .8fr)) minmax(250px, 1.2fr);
-    gap: clamp(26px, 4vw, 58px);
-    align-items: start;
-}
-footer.site-footer .footer-col { min-width: 0; }
-footer.site-footer .footer-logo { margin-bottom: 20px; }
-footer.site-footer .footer-logo .logo-est { color: #d7b875 !important; letter-spacing: 2.5px; }
-footer.site-footer .footer-logo .logo-text { color: #fff !important; line-height: 1.2; }
-footer.site-footer .footer-logo .logo-tagline { color: #a9c4d7 !important; }
-footer.site-footer .footer-col-about p {
-    max-width: 390px;
-    color: #c0d0dc !important;
-    font-size: 14px;
-    line-height: 1.85;
-}
-footer.site-footer .footer-section-title,
-footer.site-footer .footer-contact-title {
-    position: relative;
-    display: inline-block;
-    margin: 8px 0 25px;
-    padding-bottom: 12px;
-    color: #f4d79b !important;
-    font-size: 15px;
-    font-weight: 750 !important;
-    letter-spacing: 1.6px;
-    text-transform: uppercase;
-}
-footer.site-footer .footer-section-title::after,
-footer.site-footer .footer-contact-title::after {
-    content: "";
-    position: absolute;
-    left: 0;
-    bottom: 0;
-    width: 38px;
-    height: 2px;
-    border-radius: 4px;
-    background: linear-gradient(90deg, #e6c47e, #65d0f4);
-}
-footer.site-footer .footer-links-list {
-    display: grid;
-    gap: 13px;
-    margin: 0;
-    padding: 0;
-    list-style: none;
-}
-footer.site-footer .footer-links-list a {
-    display: inline-block;
-    color: #d3e0e9 !important;
-    font-size: 14px;
-    line-height: 1.55;
-    text-decoration: none;
-    transition: color .2s ease, transform .2s ease;
-}
-footer.site-footer .footer-links-list a:hover {
-    color: #75d7f5 !important;
-    padding-left: 0;
-    transform: translateX(5px);
-}
-footer.site-footer .contact-info-list { display: grid; gap: 15px; }
-footer.site-footer .contact-info-item {
-    display: flex;
-    align-items: flex-start;
-    gap: 11px;
-    color: #d3e0e9 !important;
-    font-size: 13.5px;
-    line-height: 1.7;
-}
-footer.site-footer .contact-info-item > i {
-    flex: 0 0 18px;
-    margin-top: 4px;
-    color: #e6c47e !important;
-}
-footer.site-footer .contact-info-item a {
-    color: #d3e0e9 !important;
-    text-decoration-color: rgba(117,215,245,.55);
-    text-underline-offset: 3px;
-}
-footer.site-footer .contact-info-item a:hover { color: #75d7f5 !important; }
-footer.site-footer .footer-socials {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 10px;
-    margin: 24px 0 18px;
-}
-footer.site-footer .footer-socials a {
-    display: inline-flex;
-    width: 38px;
-    height: 38px;
-    align-items: center;
-    justify-content: center;
-    border: 1px solid rgba(230,196,126,.42);
-    border-radius: 12px;
-    color: #f4d79b !important;
-    background: rgba(255,255,255,.055);
-    transition: background .2s ease, color .2s ease, transform .2s ease;
-}
-footer.site-footer .footer-socials a:hover {
-    color: #071827 !important;
-    background: #75d7f5;
-    border-color: #75d7f5;
-    transform: translateY(-3px);
-}
-footer.site-footer .footer-trustpilot-badge {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    padding: 9px 15px;
-    border: 1px solid rgba(230,196,126,.5);
-    border-radius: 999px;
-    color: #f5e2b9 !important;
-    background: rgba(255,255,255,.07);
-    font-size: 13px;
-    cursor: pointer;
-}
-footer.site-footer .footer-trustpilot-badge i { color: #75d7f5 !important; }
-footer.site-footer .footer-divider {
-    max-width: 1320px;
-    margin: 42px auto 20px;
-    border: 0;
-    height: 1px;
-    background: linear-gradient(90deg, transparent, rgba(230,196,126,.55), rgba(117,215,245,.35), transparent);
-}
-footer.site-footer .footer-bottom {
-    max-width: 1320px;
-    margin: 0 auto;
-    padding-top: 4px;
-    border-top: 0 !important;
-    color: #a9bdcb !important;
-    font-size: 12.5px;
-    letter-spacing: .25px;
-    text-align: center;
-}
-footer.site-footer .footer-bottom strong { color: #f4d79b !important; }
-@media (max-width: 900px) {
-    footer.site-footer .footer-content { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    footer.site-footer .footer-col-about,
-    footer.site-footer .footer-col:last-child { grid-column: span 2; }
-}
-@media (max-width: 560px) {
-    footer.site-footer { padding: 48px 20px 24px; }
-    footer.site-footer .footer-content { grid-template-columns: minmax(0, 1fr); gap: 28px; }
-    footer.site-footer .footer-col-about,
-    footer.site-footer .footer-col:last-child { grid-column: auto; }
-    footer.site-footer .footer-section-title,
-    footer.site-footer .footer-contact-title { margin-bottom: 18px; }
-    footer.site-footer .footer-divider { margin-top: 32px; }
-    footer.site-footer .footer-bottom { line-height: 1.8; }
-}
-
-
-/* Keep footer contact details in simple, clear white text. */
-footer.site-footer .contact-info-item,
-footer.site-footer .contact-info-item span,
-footer.site-footer .contact-info-item a {
-    color: #ffffff !important;
-}
-footer.site-footer .contact-info-item > i {
-    color: #ffffff !important;
-}
-footer.site-footer .contact-info-item a {
-    text-decoration: none;
-}
-footer.site-footer .contact-info-item a:hover {
-    color: #ffffff !important;
-    text-decoration: underline;
-}
-
-
 /* Set the footer's base font without overriding icon-font families.
    Font Awesome icons must keep their own font-family to render correctly. */
 footer.site-footer {
@@ -4963,4 +4767,36 @@ footer.site-footer .contact-info-item:nth-child(5) > i {
         font-size: 10.5px;
         line-height: 1.65;
     }
+}
+
+
+/* Keep the original warm-cream footer design and readable icon treatments. */
+footer.site-footer .footer-socials a {
+    border: 1px solid rgba(16,42,67,.18);
+    background: rgba(255,255,255,.72);
+    color: #233d59 !important;
+}
+footer.site-footer .footer-socials a:hover {
+    background: #65D0F4;
+    border-color: #65D0F4;
+    color: #ffffff !important;
+}
+footer.site-footer .footer-trustpilot-badge {
+    border: 1px solid #dcefe6;
+    background: #f2fbf6;
+    color: #263e36 !important;
+}
+footer.site-footer .footer-trustpilot-badge i {
+    color: #00B67A !important;
+}
+footer.site-footer .contact-info-item > i {
+    border: 1px solid rgba(16,42,67,.14);
+    background: rgba(255,255,255,.72);
+    color: #1598c4 !important;
+}
+footer.site-footer .footer-bottom {
+    color: #536579 !important;
+}
+footer.site-footer .footer-bottom strong {
+    color: #172b45 !important;
 }
