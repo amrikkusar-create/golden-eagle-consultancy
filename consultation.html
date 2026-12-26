@@ -20,7 +20,7 @@
     <div class="intro">
       <p class="eyebrow">PERSONALISED GUIDANCE</p>
       <h1>Book Your Online Consultation</h1>
-      <p>Choose your preferred date and time, pay the consultation fee, and submit your payment proof.</p>
+      <p>Choose your preferred date, pay the consultation fee, and submit your payment proof.</p>
     </div>
 
     <div class="steps" aria-label="Booking steps">
@@ -32,7 +32,7 @@
     <form id="consultation-form" class="booking-card">
       <section class="booking-panel" id="appointment-panel">
         <h2>Choose your appointment</h2>
-        <p class="panel-note">Select your preferred date and time. Your appointment will be confirmed after payment verification and availability confirmation.</p>
+        <p class="panel-note">Select your preferred date. Our team will review your request and contact you within 12–24 hours.</p>
         <div class="field-grid">
           <label>Full Name<input name="fullName" type="text" autocomplete="name" placeholder="Enter your full name" required></label>
           <label>Mobile Number<input name="mobile" type="tel" autocomplete="tel" inputmode="tel" placeholder="Enter mobile number" required></label>
@@ -48,7 +48,6 @@
             </select>
           </label>
           <label>Preferred Date<input name="appointmentDate" id="appointment-date" type="date" required></label>
-          <label>Preferred Time<input name="appointmentTime" type="time" required></label>
         </div>
         <p class="availability-note"><i class="fa-regular fa-calendar-check"></i> This is a preferred slot request, not a live availability reservation. Our team will confirm the appointment with you.</p>
         <button class="primary-btn" type="button" id="continue-payment">Continue to Payment <i class="fa-solid fa-arrow-right"></i></button>
@@ -83,7 +82,7 @@
 
       <section class="booking-panel hidden" id="submit-panel">
         <h2>Submit your payment details</h2>
-        <p class="panel-note">Enter your UPI transaction reference and select your payment screenshot. WhatsApp will open with your booking details; attach the selected screenshot there before sending.</p>
+        <p class="panel-note">Enter your UPI transaction reference and upload your payment screenshot to submit your request securely.</p>
         <div class="field-grid">
           <label>UPI Transaction ID / UTR<input name="transactionId" type="text" placeholder="Enter transaction reference" required></label>
           <label class="upload-field">Payment Screenshot
@@ -95,11 +94,12 @@
         <label class="confirm-check"><input name="paymentConfirmation" type="checkbox" required> I confirm that I have paid ₹1,999 and the details provided are correct.</label>
         <div class="payment-actions">
           <button class="secondary-btn" type="button" id="back-payment"><i class="fa-solid fa-arrow-left"></i> Back</button>
-          <button class="primary-btn" type="submit">Submit Booking on WhatsApp <i class="fa-brands fa-whatsapp"></i></button>
+          <button class="primary-btn" type="submit" id="submit-booking">Submit Booking <i class="fa-solid fa-arrow-right"></i></button>
         </div>
         <p class="privacy-note">Do not share your UPI PIN, OTP, card number or banking password. Golden Eagle Consultancy will never ask for these details.</p>
       </section>
     </form>
+    <section id="success-panel" class="booking-card hidden" aria-live="polite"><div class="success-mark"><i class="fa-solid fa-check"></i></div><h2>Your Booking Request Is Submitted!</h2><p>Thank you for choosing Golden Eagle Consultancy. Our team will review your request and get back to you within <strong>12–24 hours</strong>.</p><p class="panel-note">Your request is pending review. We will contact you using the details you provided.</p></section>
     <p class="support-line">Need help? Contact us on WhatsApp: <a href="https://wa.me/918847515050" target="_blank" rel="noopener noreferrer">+91 88475 15050</a></p>
   </main>
   <script src="consultation.js"></script>
