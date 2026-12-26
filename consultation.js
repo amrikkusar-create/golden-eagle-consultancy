@@ -9,14 +9,14 @@
   const dateInput = document.getElementById('appointment-date');
   const screenshotInput = document.getElementById('payment-screenshot');
   const fileName = document.getElementById('file-name');
-  let currentStep = 1;
+  const submitButton = document.getElementById('submit-booking');
+  const successPanel = document.getElementById('success-panel');
 
   const today = new Date();
   const localToday = new Date(today.getTime() - today.getTimezoneOffset() * 60000).toISOString().slice(0, 10);
   dateInput.min = localToday;
 
   function showStep(step) {
-    currentStep = step;
     panels.forEach((panel, index) => panel.classList.toggle('hidden', index !== step - 1));
     document.querySelectorAll('[data-step-indicator]').forEach(item => {
       const number = Number(item.dataset.stepIndicator);
@@ -27,8 +27,7 @@
   }
 
   function validatePanel(panel) {
-    const fields = panel.querySelectorAll('input, select');
-    for (const field of fields) {
+    for (const field of panel.querySelectorAll('input, select')) {
       if (!field.checkValidity()) {
         field.reportValidity();
         field.focus();
@@ -46,38 +45,27 @@
   document.getElementById('back-payment').addEventListener('click', () => showStep(2));
 
   screenshotInput.addEventListener('change', () => {
-    fileName.textContent = screenshotInput.files && screenshotInput.files[0]
-      ? screenshotInput.files[0].name
-      : 'No file selected';
+    fileName.textContent = screenshotInput.files && screenshotInput.files[0] ? screenshotInput.files[0].name : 'No file selected';
   });
 
-  form.addEventListener('submit', event => {
+  form.addEventListener('submit', async event => {
     event.preventDefault();
     if (!validatePanel(panels[2])) return;
     const data = new FormData(form);
-    const date = data.get('appointmentDate');
-    const time = data.get('appointmentTime');
-    const message = [
-      'NEW ONLINE CONSULTATION BOOKING - GOLDEN EAGLE CONSULTANCY',
-      '',
-      'Name: ' + data.get('fullName'),
-      'Mobile: ' + data.get('mobile'),
-      'Email: ' + data.get('email'),
-      'Consultation About: ' + data.get('consultationTopic'),
-      'Preferred Date: ' + date,
-      'Preferred Time: ' + time,
-      'Consultation Fee: INR 1,999',
-      'UPI Transaction ID / UTR: ' + data.get('transactionId'),
-      'Payment screenshot selected: ' + (screenshotInput.files[0] ? screenshotInput.files[0].name : 'Not selected'),
-      '',
-      'I will attach the payment screenshot to this WhatsApp message.',
-      'Please verify the payment and confirm my appointment.'
-    ].join('\n');
-    const whatsappUrl = 'https://wa.me/918847515050?text=' + encodeURIComponent(message);
-    const opened = window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
-    if (!opened) window.location.href = whatsappUrl;
-    window.setTimeout(() => {
-      alert('WhatsApp is opening with your booking details. Please attach your selected payment screenshot in the WhatsApp chat and press Send. Your appointment remains pending until payment and slot availability are verified.');
-    }, 300);
+    submitButton.disabled = true;
+    submitButton.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Submitting...';
+    try {
+      const response = await fetch('/api/bookings', { method: 'POST', body: data });
+      const result = await response.json().catch(() => ({}));
+      if (!response.ok) throw new Error(result.error || 'We could not submit your request. Please try again.');
+      form.classList.add('hidden');
+      successPanel.classList.remove('hidden');
+      document.querySelector('.steps').classList.add('hidden');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    } catch (error) {
+      alert(error.message || 'Unable to submit your booking. Please contact us on WhatsApp.');
+      submitButton.disabled = false;
+      submitButton.innerHTML = 'Submit Booking <i class="fa-solid fa-arrow-right"></i>';
+    }
   });
 })();
