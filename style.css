@@ -4521,3 +4521,18 @@ section[id], footer[id] { scroll-margin-top: 88px; }
         object-position: center center;
     }
 }
+
+/* Mobile enquiry card: remove excess space below the WhatsApp submit area. */
+@media (max-width: 767px) {
+    .enquiry-form-card {
+        padding-bottom: 8px;
+    }
+
+    #whatsapp-enquiry-form {
+        margin-bottom: 0;
+    }
+
+    #whatsapp-enquiry-form .whatsapp-form-note {
+        margin: 8px 0 0;
+    }
+}
