@@ -4165,3 +4165,47 @@ section[id], footer[id] { scroll-margin-top: 88px; }
         background: transparent;
     }
 }
+
+
+/* Desktop Services: keep selected country options inside the main dropdown panel. */
+@media (min-width: 901px) {
+    header .header-actions .desktop-nav .services-nav-menu {
+        width: 300px;
+        min-width: 300px;
+        max-width: calc(100vw - 32px);
+        box-sizing: border-box;
+        overflow: visible;
+    }
+
+    header .header-actions .desktop-nav .services-nav-submenu,
+    header .header-actions .desktop-nav .services-nav-work-submenu,
+    header .header-actions .desktop-nav .services-nav-study-submenu {
+        position: static !important;
+        top: auto !important;
+        left: auto !important;
+        right: auto !important;
+        width: 100%;
+        min-width: 0;
+        box-sizing: border-box;
+        margin: 0;
+        padding: 4px 8px 8px 18px;
+        border: 0;
+        border-radius: 0;
+        box-shadow: none;
+        background: #fffaf1;
+    }
+
+    header .header-actions .desktop-nav .services-nav-submenu.mobile-category-open,
+    header .header-actions .desktop-nav .services-nav-work-submenu.mobile-category-open,
+    header .header-actions .desktop-nav .services-nav-study-submenu.mobile-category-open {
+        display: block !important;
+    }
+
+    header .header-actions .desktop-nav .services-nav-submenu a,
+    header .header-actions .desktop-nav .services-nav-work-submenu a,
+    header .header-actions .desktop-nav .services-nav-study-submenu a {
+        white-space: normal;
+        padding: 8px 10px;
+        line-height: 1.35;
+    }
+}
