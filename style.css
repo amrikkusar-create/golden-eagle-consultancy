@@ -4904,3 +4904,63 @@ footer.site-footer .contact-info-item:nth-child(4) > i {
 footer.site-footer .contact-info-item:nth-child(5) > i {
     color: #4285F4 !important;
 }
+
+
+/* Improve footer proportions on small mobile screens with compact, readable text. */
+@media (max-width: 560px) {
+    footer.site-footer .footer-logo .logo-text {
+        font-size: 34px;
+    }
+
+    footer.site-footer .footer-logo .logo-tagline,
+    footer.site-footer .footer-logo .logo-est {
+        font-size: 8px;
+    }
+
+    footer.site-footer .footer-col-about p {
+        font-size: 12px;
+        line-height: 1.65;
+    }
+
+    footer.site-footer .footer-section-title,
+    footer.site-footer .footer-contact-title {
+        font-size: 13px;
+        letter-spacing: 1.1px;
+    }
+
+    footer.site-footer .footer-links-list {
+        gap: 10px;
+    }
+
+    footer.site-footer .footer-links-list a {
+        font-size: 12px;
+        line-height: 1.45;
+    }
+
+    footer.site-footer .contact-info-item {
+        font-size: 11.5px;
+        line-height: 1.55;
+        gap: 9px;
+    }
+
+    footer.site-footer .contact-info-item > i {
+        flex-basis: 28px;
+        width: 28px;
+        height: 28px;
+        font-size: 12px;
+    }
+
+    footer.site-footer .footer-trustpilot-badge {
+        font-size: 11px;
+        padding: 7px 11px;
+    }
+
+    footer.site-footer .footer-trustpilot-badge i {
+        font-size: 19px;
+    }
+
+    footer.site-footer .footer-bottom {
+        font-size: 10.5px;
+        line-height: 1.65;
+    }
+}
