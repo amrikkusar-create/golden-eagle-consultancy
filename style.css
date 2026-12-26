@@ -4536,3 +4536,35 @@ section[id], footer[id] { scroll-margin-top: 88px; }
         margin: 8px 0 0;
     }
 }
+
+
+/* Consultation call-to-action directly beneath the home hero banner. */
+.hero-consultation-cta {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 22px 16px;
+    background: #ffffff;
+    text-align: center;
+}
+
+.hero-consultation-cta .btn-consultation {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    min-height: 48px;
+    padding: 13px 30px;
+    box-sizing: border-box;
+}
+
+@media (max-width: 767px) {
+    .hero-consultation-cta {
+        padding: 16px 16px;
+    }
+
+    .hero-consultation-cta .btn-consultation {
+        width: 100%;
+        max-width: 340px;
+    }
+}
